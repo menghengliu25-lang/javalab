@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.sqlite*
+*.db
+*.log
+*.class
+__pycache__/
+*.pyc
+.openai/
+.venv/
+node_modules/

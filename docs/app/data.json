@@ -1,0 +1,4834 @@
+{
+  "topics": [
+    {
+      "week": 1,
+      "title": "数据、变量与输出"
+    },
+    {
+      "week": 2,
+      "title": "类型、运算与输入"
+    },
+    {
+      "week": 3,
+      "title": "分支与循环"
+    },
+    {
+      "week": 4,
+      "title": "数组与静态方法"
+    },
+    {
+      "week": 5,
+      "title": "方法与字符串"
+    },
+    {
+      "week": 6,
+      "title": "对象与封装"
+    },
+    {
+      "week": 7,
+      "title": "继承与重写"
+    },
+    {
+      "week": 8,
+      "title": "多态、接口与异常"
+    },
+    {
+      "week": 9,
+      "title": "集合与文件读写"
+    },
+    {
+      "week": 10,
+      "title": "JavaFX 图形界面"
+    },
+    {
+      "week": 11,
+      "title": "递归"
+    },
+    {
+      "week": 12,
+      "title": "AI 与职业伦理"
+    }
+  ],
+  "sets": [
+    [
+      "supp2",
+      "mc80",
+      "mc6",
+      "supp12",
+      "mc11",
+      "mc102",
+      "supp5",
+      "mc35",
+      "mc19",
+      "mc66",
+      "mc36",
+      "trace45",
+      "trace13",
+      "trace57",
+      "trace21",
+      "trace37",
+      "trace64",
+      "group",
+      "Ticket",
+      "countLeaps"
+    ],
+    [
+      "mc23",
+      "mc30",
+      "mc28",
+      "mc7",
+      "mc5",
+      "mc46",
+      "mc96",
+      "mc39",
+      "mc64",
+      "mc87",
+      "mc85",
+      "trace53",
+      "trace07",
+      "trace42",
+      "trace46",
+      "trace32",
+      "trace31",
+      "stock",
+      "scanBalance",
+      "bestTwoHours"
+    ],
+    [
+      "mc52",
+      "mc97",
+      "mc93",
+      "mc82",
+      "mc103",
+      "mc94",
+      "mc54",
+      "mc73",
+      "supp4",
+      "supp1",
+      "mc71",
+      "trace50",
+      "trace03",
+      "trace34",
+      "trace11",
+      "trace60",
+      "trace39",
+      "digitCount",
+      "ratio",
+      "busiestColumn"
+    ],
+    [
+      "mc78",
+      "mc95",
+      "mc13",
+      "mc15",
+      "supp8",
+      "mc34",
+      "mc60",
+      "mc79",
+      "mc31",
+      "mc57",
+      "mc101",
+      "mc70",
+      "trace19",
+      "trace14",
+      "trace05",
+      "trace27",
+      "trace63",
+      "trace49",
+      "batches",
+      "lengthWinners"
+    ],
+    [
+      "mc84",
+      "mc44",
+      "mc10",
+      "mc37",
+      "mc27",
+      "mc89",
+      "mc9",
+      "mc12",
+      "mc24",
+      "mc2",
+      "mc67",
+      "trace28",
+      "trace52",
+      "trace43",
+      "trace22",
+      "trace04",
+      "trace25",
+      "product",
+      "waitList",
+      "totalClimb"
+    ],
+    [
+      "mc1",
+      "mc92",
+      "mc107",
+      "mc26",
+      "mc8",
+      "mc75",
+      "mc58",
+      "supp10",
+      "mc83",
+      "supp3",
+      "mc20",
+      "mc45",
+      "trace16",
+      "trace38",
+      "trace44",
+      "trace36",
+      "trace08",
+      "extract",
+      "center",
+      "firstStation"
+    ],
+    [
+      "mc32",
+      "mc16",
+      "mc68",
+      "mc25",
+      "mc3",
+      "mc48",
+      "mc88",
+      "mc43",
+      "mc65",
+      "mc106",
+      "mc53",
+      "mc14",
+      "trace47",
+      "trace33",
+      "trace24",
+      "trace26",
+      "trace02",
+      "binary",
+      "lines",
+      "expandMarks"
+    ],
+    [
+      "mc22",
+      "mc77",
+      "mc100",
+      "supp16",
+      "supp11",
+      "mc56",
+      "supp13",
+      "mc59",
+      "supp9",
+      "mc104",
+      "supp0",
+      "trace06",
+      "trace55",
+      "trace51",
+      "trace09",
+      "trace62",
+      "trace17",
+      "overload",
+      "firstWarmRun",
+      "foldsFlat"
+    ],
+    [
+      "mc105",
+      "mc49",
+      "mc98",
+      "mc38",
+      "supp7",
+      "mc76",
+      "mc17",
+      "mc55",
+      "mc0",
+      "mc91",
+      "mc33",
+      "trace15",
+      "trace35",
+      "trace23",
+      "trace30",
+      "trace58",
+      "trace59",
+      "pixel",
+      "rides",
+      "missingRuns"
+    ],
+    [
+      "supp6",
+      "mc42",
+      "mc74",
+      "mc50",
+      "mc61",
+      "mc29",
+      "mc63",
+      "mc99",
+      "mc40",
+      "mc90",
+      "mc81",
+      "mc18",
+      "trace48",
+      "trace20",
+      "trace12",
+      "trace54",
+      "trace01",
+      "trace40",
+      "firstTag",
+      "splitLabel"
+    ],
+    [
+      "mc47",
+      "mc62",
+      "supp15",
+      "mc86",
+      "mc51",
+      "mc69",
+      "mc41",
+      "mc72",
+      "mc21",
+      "supp14",
+      "supp17",
+      "mc4",
+      "trace56",
+      "trace61",
+      "trace41",
+      "trace18",
+      "trace10",
+      "trace29",
+      "receipt",
+      "rotateBlocks"
+    ]
+  ],
+  "bank": [
+    {
+      "id": "mc0",
+      "type": "choice",
+      "title": "整数除法",
+      "week": 1,
+      "prompt": "What is printed?",
+      "code": "int a = 7, b = 2;\ndouble x = a / b;\nSystem.out.println(x + 0.5);",
+      "options": [
+        "3.0",
+        "3.5",
+        "4.0",
+        "4.5"
+      ],
+      "correct": 1,
+      "why": "两个操作数都是 int，7 / 2 先得到 3。赋值给 double 后得到 3.0，再加 0.5。",
+      "points": 2
+    },
+    {
+      "id": "mc1",
+      "type": "choice",
+      "title": "表达式",
+      "week": 1,
+      "prompt": "What is printed?",
+      "code": "System.out.println(2 + 3 + \"x\" + 4 + 1);",
+      "options": [
+        "23x41",
+        "5x5",
+        "23x5",
+        "5x41"
+      ],
+      "correct": 3,
+      "why": "加号从左到右求值。前两个整数相加得到 5，遇到字符串后继续做拼接。",
+      "points": 2
+    },
+    {
+      "id": "mc2",
+      "type": "choice",
+      "title": "Scanner",
+      "week": 2,
+      "prompt": "The input consists of two lines, 42 and Java, each followed by a newline. What is printed?",
+      "code": "Scanner in = new Scanner(System.in);\nint n = in.nextInt();\nString s = in.nextLine();\nSystem.out.println(n + \"[\" + s + \"]\");",
+      "options": [
+        "42[]",
+        "42[Java]",
+        "42[42]",
+        "An exception is thrown."
+      ],
+      "correct": 0,
+      "why": "nextInt() 读走数字，换行符仍在输入中。紧接着的 nextLine() 读到当前行末，返回空串。",
+      "points": 2
+    },
+    {
+      "id": "mc3",
+      "type": "choice",
+      "title": "调试",
+      "week": 2,
+      "prompt": "What happens when this code appears inside main?",
+      "code": "int n = 3;\nint result = Math.pow(n, 2);\nSystem.out.println(result);",
+      "options": [
+        "It prints 9.",
+        "It prints 9.0.",
+        "Compilation fails.",
+        "It throws ArithmeticException."
+      ],
+      "correct": 2,
+      "why": "Math.pow 返回 double，不能直接赋给 int。这里可以直接用 n * n。",
+      "points": 2
+    },
+    {
+      "id": "mc4",
+      "type": "choice",
+      "title": "短路求值",
+      "week": 3,
+      "prompt": "What is printed?",
+      "code": "int x = 0;\nif (x != 0 && 12 / x > 2) {\n    x++;\n} else {\n    x += 2;\n}\nSystem.out.println(x);",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "An ArithmeticException is thrown."
+      ],
+      "correct": 0,
+      "why": "&& 左侧为 false 时跳过右侧，所以不会发生除零。程序走 else 分支。",
+      "points": 2
+    },
+    {
+      "id": "mc5",
+      "type": "choice",
+      "title": "循环控制",
+      "week": 3,
+      "prompt": "What is printed?",
+      "code": "int sum = 0;\nfor (int i = 1; i <= 6; i++) {\n    if (i % 2 == 0) continue;\n    if (i > 4) break;\n    sum += i;\n}\nSystem.out.println(sum);",
+      "options": [
+        "3",
+        "4",
+        "9",
+        "10"
+      ],
+      "correct": 1,
+      "why": "偶数被 continue 跳过，i 为 5 时 break 结束循环。只有 1 和 3 加入总和。",
+      "points": 2
+    },
+    {
+      "id": "mc6",
+      "type": "choice",
+      "title": "数组引用",
+      "week": 4,
+      "prompt": "What is printed?",
+      "code": "int[] a = {2, 4, 6};\nint[] b = a;\nb[1] = b[0] + b[2];\nb = new int[3];\nSystem.out.println(a[1] + b[1]);",
+      "options": [
+        "0",
+        "4",
+        "8",
+        "12"
+      ],
+      "correct": 2,
+      "why": "第一次赋值让 a 和 b 指向同一数组，修改后 a[1] 为 8。随后 b 指向新数组，其中元素默认为 0。",
+      "points": 2
+    },
+    {
+      "id": "mc7",
+      "type": "choice",
+      "title": "数组遍历",
+      "week": 4,
+      "prompt": "What is printed?",
+      "code": "int[] a = {1, 2, 3, 4};\nfor (int x : a) {\n    x *= 2;\n}\nSystem.out.println(a[0] + a[3]);",
+      "options": [
+        "5",
+        "8",
+        "10",
+        "12"
+      ],
+      "correct": 0,
+      "why": "增强 for 将每个 int 元素的值复制给局部变量 x。给 x 重新赋值不会改动数组。",
+      "points": 2
+    },
+    {
+      "id": "mc8",
+      "type": "choice",
+      "title": "方法重载",
+      "week": 4,
+      "prompt": "Which overload is selected by f(3, 4.0)?",
+      "code": "static String f(int a, int b) { return \"A\"; }\nstatic String f(double a, int b) { return \"B\"; }\nstatic String f(double a, double b) { return \"C\"; }",
+      "options": [
+        "f(int, int)",
+        "f(double, int)",
+        "No overload matches.",
+        "f(double, double)"
+      ],
+      "correct": 3,
+      "why": "4.0 是 double，不能自动缩窄为 int。第一个实参 3 可以拓宽为 double，因此第三个重载匹配。",
+      "points": 2
+    },
+    {
+      "id": "mc9",
+      "type": "choice",
+      "title": "字符与字符串",
+      "week": 5,
+      "prompt": "Given String s = \"Java\", which expression returns a char equal to 'a'?",
+      "code": "",
+      "options": [
+        "s.substring(1, 2)",
+        "s.charAt(1)",
+        "s.charAt(2)",
+        "s.substring(1)"
+      ],
+      "correct": 1,
+      "why": "charAt(1) 返回下标 1 的字符 'a'。substring 返回 String，即使结果只包含一个字符。",
+      "points": 2
+    },
+    {
+      "id": "mc10",
+      "type": "choice",
+      "title": "字符串截取",
+      "week": 5,
+      "prompt": "What is printed?",
+      "code": "String s = \"abcdef\";\ns.substring(2);\nSystem.out.println(s.substring(1, 4));",
+      "options": [
+        "cde",
+        "bcde",
+        "bcd",
+        "def"
+      ],
+      "correct": 2,
+      "why": "String 不可变，第一次截取的结果没有保存。第二次截取包含下标 1、2、3，结束下标 4 不包含在内。",
+      "points": 2
+    },
+    {
+      "id": "mc11",
+      "type": "choice",
+      "title": "相等判断",
+      "week": 5,
+      "prompt": "What is printed?",
+      "code": "String a = new String(\"hi\");\nString b = new String(\"hi\");\nSystem.out.println((a == b) + \" \" + a.equals(b));",
+      "options": [
+        "true true",
+        "true false",
+        "false false",
+        "false true"
+      ],
+      "correct": 3,
+      "why": "两次 new 创建不同对象，== 比较引用。String 的 equals 比较字符内容。",
+      "points": 2
+    },
+    {
+      "id": "mc12",
+      "type": "choice",
+      "title": "构造器",
+      "week": 6,
+      "prompt": "What is printed by new Box(7).size() when passed to println?",
+      "code": "class Box {\n    private int size;\n    Box(int size) { size = size; }\n    int size() { return size; }\n}",
+      "options": [
+        "7",
+        "0",
+        "null",
+        "Compilation fails."
+      ],
+      "correct": 1,
+      "why": "同名形参遮蔽了字段，size = size 只给形参自身赋值。字段保持默认值 0，正确写法是 this.size = size。",
+      "points": 2
+    },
+    {
+      "id": "mc13",
+      "type": "choice",
+      "title": "封装",
+      "week": 6,
+      "prompt": "Which change lets unrelated classes read the balance while keeping the field private and providing no public way to change it?",
+      "code": "class Account {\n    private int balance;\n}",
+      "options": [
+        "Make balance public.",
+        "Add public void setBalance(int n) { balance = n; }",
+        "Add private int getBalance() { return balance; }",
+        "Add public int getBalance() { return balance; }"
+      ],
+      "correct": 3,
+      "why": "公开的 getter 返回 int 值，外部可以读取余额。字段仍为 private，且没有公开的写入方法。",
+      "points": 2
+    },
+    {
+      "id": "mc14",
+      "type": "choice",
+      "title": "父类构造器",
+      "week": 7,
+      "prompt": "Which line makes the subclass constructor compile?",
+      "code": "class Item {\n    Item(int id) { }\n}\nclass Book extends Item {\n    Book(int id) {\n        // insert one line here\n    }\n}",
+      "options": [
+        "this(id);",
+        "super();",
+        "super(id);",
+        "Item(id);"
+      ],
+      "correct": 2,
+      "why": "父类只声明了带 int 参数的构造器。super(id) 调用它，this(id) 会递归调用当前构造器。",
+      "points": 2
+    },
+    {
+      "id": "mc15",
+      "type": "choice",
+      "title": "重写",
+      "week": 7,
+      "prompt": "Which declaration can replace the comment and correctly override show()?",
+      "code": "class A { public void show() { } }\nclass B extends A {\n    // insert one method here\n}",
+      "options": [
+        "public void show() { }",
+        "protected void show() { }",
+        "public void show(int n) { }",
+        "public static void show() { }"
+      ],
+      "correct": 0,
+      "why": "重写需要匹配方法签名，且不能缩小访问范围。加参数会形成重载，静态方法也无法重写实例方法。",
+      "points": 2
+    },
+    {
+      "id": "mc16",
+      "type": "choice",
+      "title": "多态",
+      "week": 8,
+      "prompt": "What is printed by System.out.println(new Test().run())?",
+      "code": "class A {\n    int n = 1;\n    int value() { return n; }\n}\nclass B extends A {\n    int n = 2;\n    int value() { return n; }\n}\nclass Test {\n    int run() { A a = new B(); return a.n + a.value(); }\n}",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "correct": 3,
+      "why": "字段 a.n 按声明类型 A 取 1。重写的实例方法按实际对象 B 调用，返回 2。",
+      "points": 2
+    },
+    {
+      "id": "mc17",
+      "type": "choice",
+      "title": "接口",
+      "week": 8,
+      "prompt": "Which implementation makes this concrete class compile?",
+      "code": "interface Printable { void print(); }\nclass Report implements Printable {\n    // insert one method here\n}",
+      "options": [
+        "void print() { }",
+        "private void print() { }",
+        "public void print() { }",
+        "public static void print() { }"
+      ],
+      "correct": 2,
+      "why": "这里的接口方法默认为 public abstract。具体类需要提供 public 的实例方法。",
+      "points": 2
+    },
+    {
+      "id": "mc18",
+      "type": "choice",
+      "title": "抽象类",
+      "week": 8,
+      "prompt": "Which statement compiles inside a method?",
+      "code": "abstract class Shape { abstract int area(); }\nclass Square extends Shape { int area() { return 4; } }",
+      "options": [
+        "Shape s = new Square();",
+        "Shape s = new Shape();",
+        "Square s = new Shape();",
+        "Square s = (Shape) new Square();"
+      ],
+      "correct": 0,
+      "why": "抽象类可以作为引用类型，具体子类可以实例化。最后一项的右侧表达式类型为 Shape，不能直接赋给 Square。",
+      "points": 2
+    },
+    {
+      "id": "mc19",
+      "type": "choice",
+      "title": "异常处理",
+      "week": 8,
+      "prompt": "What is printed?",
+      "code": "try {\n    System.out.print(\"A\");\n    Integer.parseInt(\"3.5\");\n    System.out.print(\"B\");\n} catch (NumberFormatException e) {\n    System.out.print(\"C\");\n} finally {\n    System.out.print(\"D\");\n}",
+      "options": [
+        "ABCD",
+        "ACD",
+        "AD",
+        "AC"
+      ],
+      "correct": 1,
+      "why": "parseInt 无法把带小数点的字符串解析成整数，抛出异常后跳过 B，执行 catch 和 finally。",
+      "points": 2
+    },
+    {
+      "id": "mc20",
+      "type": "choice",
+      "title": "List",
+      "week": 9,
+      "prompt": "What is printed?",
+      "code": "List<Integer> a = new ArrayList<>(List.of(2, 4, 6));\na.remove(2);\nSystem.out.println(a);",
+      "options": [
+        "[4, 6]",
+        "[2, 6]",
+        "[2, 4]",
+        "[2, 4, 6]"
+      ],
+      "correct": 2,
+      "why": "参数 2 是 int，调用 remove(int index) 删除下标 2 的元素。按值删除 2 可以传入 Integer.valueOf(2)。",
+      "points": 2
+    },
+    {
+      "id": "mc21",
+      "type": "choice",
+      "title": "Set",
+      "week": 9,
+      "prompt": "What is printed?",
+      "code": "Set<String> s = new HashSet<>();\ns.add(\"Java\");\ns.add(\"java\");\nboolean added = s.add(new String(\"Java\"));\nSystem.out.println(s.size() + \" \" + added);",
+      "options": [
+        "1 false",
+        "2 false",
+        "2 true",
+        "3 true"
+      ],
+      "correct": 1,
+      "why": "字符串相等判断区分大小写。第三次插入与第一次内容相同，Set 拒绝重复元素并返回 false。",
+      "points": 2
+    },
+    {
+      "id": "mc22",
+      "type": "choice",
+      "title": "Map",
+      "week": 9,
+      "prompt": "What is printed?",
+      "code": "Map<Character, Integer> m = new HashMap<>();\nfor (char c : \"aba\".toCharArray()) {\n    m.put(c, m.getOrDefault(c, 0) + 1);\n}\nSystem.out.println(m.size() + \" \" + m.get('a'));",
+      "options": [
+        "2 2",
+        "3 2",
+        "2 1",
+        "3 1"
+      ],
+      "correct": 0,
+      "why": "Map 中只有 a 和 b 两个键。第二次遇到 a 时读取旧值 1，再写回 2。",
+      "points": 2
+    },
+    {
+      "id": "mc23",
+      "type": "choice",
+      "title": "文件读取",
+      "week": 9,
+      "prompt": "A text file contains three lines: Java, a blank line, and Code. What is printed if the file opens successfully?",
+      "code": "int count = 0;\ntry (Scanner in = new Scanner(new File(\"data.txt\"))) {\n    while (in.hasNextLine()) {\n        in.nextLine();\n        count++;\n    }\n}\nSystem.out.println(count);\n// The enclosing method declares throws IOException.",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": 3,
+      "why": "hasNextLine 和 nextLine 按行读取，空行也会返回一个空字符串并计数。",
+      "points": 2
+    },
+    {
+      "id": "mc24",
+      "type": "choice",
+      "title": "JavaFX 绑定",
+      "week": 10,
+      "prompt": "A JavaFX pane has a width of 600 pixels after resizing. What is the centerX value of its circle?",
+      "code": "circle.centerXProperty().bind(pane.widthProperty().divide(2));",
+      "options": [
+        "300",
+        "600",
+        "1200",
+        "It keeps its initial value."
+      ],
+      "correct": 0,
+      "why": "属性绑定会随依赖属性的变化更新。圆心横坐标始终等于面板宽度的一半。",
+      "points": 2
+    },
+    {
+      "id": "mc25",
+      "type": "choice",
+      "title": "JavaFX 事件",
+      "week": 10,
+      "prompt": "A label initially displays Ready. What does it display after two clicks on the button?",
+      "code": "button.setOnAction(e -> label.setText(label.getText() + \"!\"));",
+      "options": [
+        "Ready",
+        "Ready!",
+        "Ready!!",
+        "!!"
+      ],
+      "correct": 2,
+      "why": "每次点击都会调用处理器，读取标签当前的文字并追加一个感叹号。",
+      "points": 2
+    },
+    {
+      "id": "mc26",
+      "type": "choice",
+      "title": "递归返回值",
+      "week": 11,
+      "prompt": "What does f(5) return?",
+      "code": "static int f(int n) {\n    if (n <= 0) return 0;\n    return n + f(n - 2);\n}",
+      "options": [
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "correct": 3,
+      "why": "递归参数依次是 5、3、1、−1，最后一次返回 0。逐层相加得到 9。",
+      "points": 2
+    },
+    {
+      "id": "mc27",
+      "type": "choice",
+      "title": "递归顺序",
+      "week": 11,
+      "prompt": "What is printed by show(3)?",
+      "code": "static void show(int n) {\n    if (n == 0) return;\n    System.out.print(n);\n    show(n - 1);\n    System.out.print(n);\n}",
+      "options": [
+        "3211230",
+        "321123",
+        "123321",
+        "321321"
+      ],
+      "correct": 1,
+      "why": "进入递归时依次打印 3、2、1。抵达 0 后直接返回，回退时依次打印 1、2、3。",
+      "points": 2
+    },
+    {
+      "id": "mc28",
+      "type": "choice",
+      "title": "递归边界",
+      "week": 11,
+      "prompt": "Which condition safely completes this method for every non-null array when called with i = 0, including an empty array?",
+      "code": "static int countPositive(int[] a, int i) {\n    if (/* condition */) return 0;\n    return (a[i] > 0 ? 1 : 0) + countPositive(a, i + 1);\n}",
+      "options": [
+        "i == a.length",
+        "i > a.length",
+        "i == a.length - 1",
+        "a[i] == 0"
+      ],
+      "correct": 0,
+      "why": "i 等于数组长度时已经没有元素可处理，必须在访问 a[i] 前结束。提前一位停止会漏掉最后一个元素。",
+      "points": 2
+    },
+    {
+      "id": "mc29",
+      "type": "choice",
+      "title": "人工复核",
+      "week": 12,
+      "prompt": "An automated spam filter blocks many genuine messages in one language. Which response gives affected users a meaningful way to correct mistakes?",
+      "code": "",
+      "options": [
+        "Publish only the average accuracy.",
+        "Let users flag errors for reviewers who can restore blocked messages.",
+        "Run each disputed message through the unchanged filter twice.",
+        "Hide the reason a message was blocked."
+      ],
+      "correct": 1,
+      "why": "有权恢复消息的复核人员可以纠正具体误判，反馈渠道也有助于发现同一语言中的系统性错误。",
+      "points": 2
+    },
+    {
+      "id": "mc30",
+      "type": "choice",
+      "title": "二进制表示",
+      "week": 1,
+      "prompt": "What is printed?",
+      "code": "int a = 0b10110;\nSystem.out.println(a);",
+      "options": [
+        "12",
+        "20",
+        "22",
+        "26"
+      ],
+      "correct": 2,
+      "why": "二进制 10110 的三个 1 分别代表 16、4、2，相加得到 22。",
+      "points": 2
+    },
+    {
+      "id": "mc31",
+      "type": "choice",
+      "title": "编译与运行",
+      "week": 1,
+      "prompt": "Main.java defines the public class Main with a valid main method and no package declaration. Which command runs the compiled class from the current directory after javac Main.java succeeds?",
+      "code": "",
+      "options": [
+        "java -cp . Main",
+        "javac Main.class",
+        "java Main.class",
+        "javac -cp . Main"
+      ],
+      "correct": 0,
+      "why": "javac 把源文件编译成字节码，java 按类名启动程序。-cp . 将当前目录设为类路径。",
+      "points": 2
+    },
+    {
+      "id": "mc32",
+      "type": "choice",
+      "title": "转义字符",
+      "week": 1,
+      "prompt": "What is printed on the line?",
+      "code": "System.out.println(\"C:\\\\lab\\\\\\\"ok\\\"\");",
+      "options": [
+        "C:lab\"ok\"",
+        "C:\\\\lab\\\\ok",
+        "C:\\lab\\ok",
+        "C:\\lab\\\"ok\""
+      ],
+      "correct": 3,
+      "why": "每个双反斜杠输出一个反斜杠，转义双引号输出一个双引号。",
+      "points": 2
+    },
+    {
+      "id": "mc33",
+      "type": "choice",
+      "title": "变量声明",
+      "week": 1,
+      "prompt": "Which declaration compiles as written?",
+      "code": "",
+      "options": [
+        "int 2nd = 2;",
+        "double score_2 = 7;",
+        "char grade = \"A\";",
+        "boolean ready = 1;"
+      ],
+      "correct": 1,
+      "why": "变量名可以包含下划线和非开头的数字。整数 7 可自动拓宽为 double，char 和 boolean 则需要合适的值。",
+      "points": 2
+    },
+    {
+      "id": "mc34",
+      "type": "choice",
+      "title": "二进制位数",
+      "week": 1,
+      "prompt": "How many distinct patterns can be stored using exactly 5 bits?",
+      "code": "",
+      "options": [
+        "32",
+        "10",
+        "25",
+        "31"
+      ],
+      "correct": 0,
+      "why": "每一位有两种选择，5 位共有 2 的 5 次方种组合。全零也算一种组合。",
+      "points": 2
+    },
+    {
+      "id": "mc35",
+      "type": "choice",
+      "title": "输出次序",
+      "week": 1,
+      "prompt": "What appears on the first line of output?",
+      "code": "System.out.print(\"A\");\nSystem.out.println(\"B\");\nSystem.out.print(\"C\");",
+      "options": [
+        "A",
+        "ABC",
+        "AB",
+        "BC"
+      ],
+      "correct": 2,
+      "why": "print 不换行，println 先输出 B 再换行，因此 C 出现在第二行。",
+      "points": 2
+    },
+    {
+      "id": "mc36",
+      "type": "choice",
+      "title": "数值限幅",
+      "week": 2,
+      "prompt": "What is printed?",
+      "code": "double speed = 9.7;\nlong rounded = Math.round(speed);\nSystem.out.print(Math.max(1, Math.min(8, rounded)));",
+      "options": [
+        "1",
+        "8",
+        "9",
+        "10"
+      ],
+      "correct": 1,
+      "why": "四舍五入后得到 10。Math.min 把结果限制在 8 以内，Math.max 检查下限后仍得到 8。",
+      "points": 2
+    },
+    {
+      "id": "mc37",
+      "type": "choice",
+      "title": "负数转换",
+      "week": 2,
+      "prompt": "What is printed?",
+      "code": "double d = -2.7;\nSystem.out.println((int) d + \" \" + (int) Math.floor(d));",
+      "options": [
+        "-3 -3",
+        "-2 -2",
+        "-3 -2",
+        "-2 -3"
+      ],
+      "correct": 3,
+      "why": "转为 int 会向零截断。floor 取不大于给定值的最大整数，所以这里是 −3。",
+      "points": 2
+    },
+    {
+      "id": "mc38",
+      "type": "choice",
+      "title": "数值精度",
+      "week": 2,
+      "prompt": "Which expression evaluates to true in Java?",
+      "code": "",
+      "options": [
+        "0.1 + 0.2 == 0.3",
+        "0.1 + 0.2 < 0.3",
+        "Math.abs((0.1 + 0.2) - 0.3) < 1e-9",
+        "0.1 + 0.2 == 0.31"
+      ],
+      "correct": 2,
+      "why": "这些十进制小数在 double 中使用二进制近似值。0.1 + 0.2 略大于 0.3，差的绝对值小于给定容差。",
+      "points": 2
+    },
+    {
+      "id": "mc39",
+      "type": "choice",
+      "title": "数值转换",
+      "week": 2,
+      "prompt": "What is printed?",
+      "code": "int a = 5, b = 2;\nSystem.out.println((double) (a / b) + \" \" + (double) a / b);",
+      "options": [
+        "2.0 2.5",
+        "2.5 2.5",
+        "2.0 2.0",
+        "2.5 2.0"
+      ],
+      "correct": 0,
+      "why": "左边先做整数除法再转换。右边在除法前将 a 转为 double，保留了小数部分。",
+      "points": 2
+    },
+    {
+      "id": "mc40",
+      "type": "choice",
+      "title": "运行时错误",
+      "week": 2,
+      "prompt": "What happens when the following statements execute?",
+      "code": "int n = 0;\nSystem.out.println(10 % n);",
+      "options": [
+        "It prints 0.",
+        "It prints NaN.",
+        "Compilation fails.",
+        "It throws ArithmeticException."
+      ],
+      "correct": 3,
+      "why": "整数求余的除数为零会在运行时抛出 ArithmeticException。",
+      "points": 2
+    },
+    {
+      "id": "mc41",
+      "type": "choice",
+      "title": "数学函数",
+      "week": 2,
+      "prompt": "What is printed?",
+      "code": "double angle = Math.toRadians(30);\nSystem.out.println(Math.round(10 * Math.sin(angle)));",
+      "options": [
+        "0",
+        "5",
+        "10",
+        "30"
+      ],
+      "correct": 1,
+      "why": "Math.sin 使用弧度。30 度对应的正弦值约为 0.5，乘 10 并取整得到 5。",
+      "points": 2
+    },
+    {
+      "id": "mc42",
+      "type": "choice",
+      "title": "switch 分支",
+      "week": 3,
+      "prompt": "What is printed?",
+      "code": "int n = 2;\nswitch (n) {\n    case 1: System.out.print(\"A\"); break;\n    case 2: System.out.print(\"B\");\n    case 3: System.out.print(\"C\"); break;\n    default: System.out.print(\"D\");\n}",
+      "options": [
+        "B",
+        "BCD",
+        "C",
+        "BC"
+      ],
+      "correct": 3,
+      "why": "从 case 2 开始执行，它的末尾没有 break，因此还会执行 case 3，再由 break 退出。",
+      "points": 2
+    },
+    {
+      "id": "mc43",
+      "type": "choice",
+      "title": "while 循环",
+      "week": 3,
+      "prompt": "What is printed?",
+      "code": "int n = 5030, sum = 0;\nwhile (n > 0) {\n    sum += n % 10;\n    n /= 10;\n}\nSystem.out.println(sum);",
+      "options": [
+        "4",
+        "8",
+        "53",
+        "5030"
+      ],
+      "correct": 1,
+      "why": "每次取末位再用整数除法去掉末位，依次加上 0、3、0、5。",
+      "points": 2
+    },
+    {
+      "id": "mc44",
+      "type": "choice",
+      "title": "do-while 循环",
+      "week": 3,
+      "prompt": "What is printed?",
+      "code": "int x = 4;\ndo {\n    x -= 2;\n} while (x > 4);\nSystem.out.println(x);",
+      "options": [
+        "2",
+        "4",
+        "0",
+        "The loop never ends."
+      ],
+      "correct": 0,
+      "why": "do-while 先执行一次循环体，再检查条件。第一次减二后 x 为 2，循环结束。",
+      "points": 2
+    },
+    {
+      "id": "mc45",
+      "type": "choice",
+      "title": "变量作用域",
+      "week": 3,
+      "prompt": "What happens when this code is placed inside main?",
+      "code": "for (int i = 0; i < 3; i++) {\n    System.out.print(i);\n}\nSystem.out.print(i);",
+      "options": [
+        "It prints 0123.",
+        "It prints 0122.",
+        "Compilation fails.",
+        "It prints 012 and throws an exception."
+      ],
+      "correct": 2,
+      "why": "循环初始化位置声明的 i 只在这个 for 语句内可见。最后一行引用了已超出作用域的名字。",
+      "points": 2
+    },
+    {
+      "id": "mc46",
+      "type": "choice",
+      "title": "整除与边界",
+      "week": 3,
+      "prompt": "Which condition makes the loop count all positive multiples of 4 up to and including limit for every limit from 1 to 100?",
+      "code": "int count = 0;\nfor (int i = 1; /* condition */; i++) {\n    if (i % 4 == 0) count++;\n}",
+      "options": [
+        "i < limit",
+        "i <= limit / 4",
+        "i <= limit",
+        "i <= limit + 1"
+      ],
+      "correct": 2,
+      "why": "i 每次只增加 1，必须检查到 limit 自身。少一次会漏掉恰好为 4 的倍数的上界，多一次会把上界外的数算进去。",
+      "points": 2
+    },
+    {
+      "id": "mc47",
+      "type": "choice",
+      "title": "条件判断",
+      "week": 3,
+      "prompt": "What is printed?",
+      "code": "int x = 2, y = 3;\nif (x > 0)\n    if (y < x) System.out.print(\"A\");\n    else System.out.print(\"B\");\nSystem.out.print(\"C\");",
+      "options": [
+        "BC",
+        "AC",
+        "C",
+        "ABC"
+      ],
+      "correct": 0,
+      "why": "else 与最近尚未配对的 if 结合。外层成立，内层不成立，于是打印 B，然后执行最后一行。",
+      "points": 2
+    },
+    {
+      "id": "mc48",
+      "type": "choice",
+      "title": "数组下标",
+      "week": 4,
+      "prompt": "What is printed?",
+      "code": "int[] a = {3, 0, 1, 2};\nSystem.out.println(a[a[0]]);",
+      "options": [
+        "0",
+        "2",
+        "3",
+        "An exception is thrown."
+      ],
+      "correct": 1,
+      "why": "先求 a[0] 得到 3，再读取下标 3 的元素 2。",
+      "points": 2
+    },
+    {
+      "id": "mc49",
+      "type": "choice",
+      "title": "最值初始化",
+      "week": 4,
+      "prompt": "Which initializer gives the greatest change between consecutive readings, even if all changes are negative? The array has at least two readings. All differences fit in int.",
+      "code": "static int largestStep(int[] a) {\n    int best = /* initializer */;\n    for (int i = 1; i < a.length; i++) {\n        best = Math.max(best, a[i] - a[i - 1]);\n    }\n    return best;\n}",
+      "options": [
+        "0",
+        "a[0]",
+        "Math.abs(a[1] - a[0])",
+        "a[1] - a[0]"
+      ],
+      "correct": 3,
+      "why": "首对读数的差是一个有效的候选值。例如读数从 9 降到 6，唯一的变化是 −3。用 0 或绝对值初始化都会高估结果。",
+      "points": 2
+    },
+    {
+      "id": "mc50",
+      "type": "choice",
+      "title": "数组形参",
+      "week": 4,
+      "prompt": "What is printed by run()?",
+      "code": "static void update(int[] a, int x) {\n    a[0] += x;\n    x = 0;\n}\nstatic void run() {\n    int[] a = {4};\n    int x = 3;\n    update(a, x);\n    System.out.println(a[0] + \" \" + x);\n}",
+      "options": [
+        "7 3",
+        "7 0",
+        "4 0",
+        "4 3"
+      ],
+      "correct": 0,
+      "why": "数组引用的副本仍能访问同一数组。给方法内的 int 形参重新赋值，只会更改这个局部副本。",
+      "points": 2
+    },
+    {
+      "id": "mc51",
+      "type": "choice",
+      "title": "嵌套循环",
+      "week": 4,
+      "prompt": "What is printed?",
+      "code": "int count = 0;\nfor (int i = 0; i < 4; i++) {\n    for (int j = i + 1; j < 4; j++) {\n        count++;\n    }\n}\nSystem.out.println(count);",
+      "options": [
+        "4",
+        "8",
+        "6",
+        "10"
+      ],
+      "correct": 2,
+      "why": "每轮内层分别执行 3、2、1、0 次，共 6 次。每对不同下标只访问一次。",
+      "points": 2
+    },
+    {
+      "id": "mc52",
+      "type": "choice",
+      "title": "数组初始值",
+      "week": 4,
+      "prompt": "What is printed?",
+      "code": "int[] a = new int[3];\na[1] = 5;\na[2] = a[0] + a[1];\nSystem.out.println(a.length + a[2]);",
+      "options": [
+        "5",
+        "7",
+        "Compilation fails.",
+        "8"
+      ],
+      "correct": 3,
+      "why": "新建 int 数组的元素默认是 0。因此 a[2] 为 5，再加上长度 3 得 8。",
+      "points": 2
+    },
+    {
+      "id": "mc53",
+      "type": "choice",
+      "title": "间隔采样",
+      "week": 4,
+      "prompt": "What is printed?",
+      "code": "int[] a = {9, 7, 5, 3, 1};\nint[] b = new int[2];\nfor (int i = 0; i < b.length; i++) {\n    b[i] = a[a.length - 1 - 3 * i];\n}\nSystem.out.println(Arrays.toString(b));",
+      "options": [
+        "[9, 3]",
+        "[1, 7]",
+        "[1, 3]",
+        "[9, 7]"
+      ],
+      "correct": 1,
+      "why": "目标数组有两个位置。代入 i 为 0 和 1，分别得到源数组下标 4 和 1，读到 1 和 7。",
+      "points": 2
+    },
+    {
+      "id": "mc54",
+      "type": "choice",
+      "title": "方法签名",
+      "week": 5,
+      "prompt": "Which declaration can be added to the same class as a legal overload?",
+      "code": "static int score(int x) { return x; }",
+      "options": [
+        "static double score(int x) { return x; }",
+        "int score(int y) { return y; }",
+        "static int score(int x, int y) { return x + y; }",
+        "public static int score(int n) { return n; }"
+      ],
+      "correct": 2,
+      "why": "重载要求参数列表有区别。只改变返回类型、形参名、访问修饰符或 static 无法得到新的方法签名。",
+      "points": 2
+    },
+    {
+      "id": "mc55",
+      "type": "choice",
+      "title": "字符串比较",
+      "week": 5,
+      "prompt": "What is printed?",
+      "code": "String a = \"Zoo\";\nString b = \"apple\";\nSystem.out.println(a.compareTo(b) < 0);",
+      "options": [
+        "true",
+        "false",
+        "0",
+        "Compilation fails."
+      ],
+      "correct": 0,
+      "why": "compareTo 按对应字符的编码值逐位比较。首个字符 Z 的编码值小于 a，所以比较结果为负。",
+      "points": 2
+    },
+    {
+      "id": "mc56",
+      "type": "choice",
+      "title": "子串查找",
+      "week": 5,
+      "prompt": "What is printed?",
+      "code": "String s = \"bananas\";\nSystem.out.println(s.indexOf(\"ana\", 2) + \" \" + s.indexOf(\"x\"));",
+      "options": [
+        "1 0",
+        "3 -1",
+        "1 -1",
+        "3 0"
+      ],
+      "correct": 1,
+      "why": "从下标 2 开始寻找，下一处 ana 起于下标 3。未找到 x 时 indexOf 返回 −1。",
+      "points": 2
+    },
+    {
+      "id": "mc57",
+      "type": "choice",
+      "title": "循环构造字符串",
+      "week": 5,
+      "prompt": "What is printed?",
+      "code": "String word = \"bank\";\nString out = \"\";\nfor (int i = 0; i < word.length(); i++) {\n    out += word.charAt(i);\n    if (i == 1) out += out;\n}\nSystem.out.print(out);",
+      "options": [
+        "bankbank",
+        "bannk",
+        "baabnk",
+        "babank"
+      ],
+      "correct": 3,
+      "why": "读到第二个字符后 out 为 ba。执行 out += out 得到 baba，随后再依次追加 n 与 k。",
+      "points": 2
+    },
+    {
+      "id": "mc58",
+      "type": "choice",
+      "title": "短字符串",
+      "week": 5,
+      "prompt": "Which expression returns true exactly when a non-null string s starts and ends with the same character? It must return false for the empty string.",
+      "code": "",
+      "options": [
+        "!s.isEmpty() && s.charAt(0) == s.charAt(s.length() - 1)",
+        "s.charAt(0) == s.charAt(s.length())",
+        "s.isEmpty() && s.charAt(0) == s.charAt(0)",
+        "s.length() > 1 && s.charAt(0) == s.charAt(s.length() - 1)"
+      ],
+      "correct": 0,
+      "why": "先排除空串再取首尾字符，最后一个下标等于长度减一。单字符字符串的首尾相同，必须返回 true。",
+      "points": 2
+    },
+    {
+      "id": "mc59",
+      "type": "choice",
+      "title": "字符筛选",
+      "week": 5,
+      "prompt": "What is printed?",
+      "code": "String s = \"xT3aG!\";\nString out = \"\";\nfor (int i = 0; i < s.length(); i++) {\n    char c = s.charAt(i);\n    if (Character.isUpperCase(c)) out = c + out;\n}\nSystem.out.print(out);",
+      "options": [
+        "TG",
+        "xTaG",
+        "GT",
+        "xa"
+      ],
+      "correct": 2,
+      "why": "只保留大写 T 和 G。新字符每次放在已有结果前面，先得到 T，再得到 GT。",
+      "points": 2
+    },
+    {
+      "id": "mc60",
+      "type": "choice",
+      "title": "递归终止条件",
+      "week": 11,
+      "prompt": "This method checks whether a non-null string contains a slash. Which base case completes it?",
+      "code": "static boolean hasSlash(String s) {\n    // insert one line\n    return s.charAt(0) == '/' || hasSlash(s.substring(1));\n}",
+      "options": [
+        "if (s.isEmpty()) return true;",
+        "if (s.isEmpty()) return false;",
+        "if (s.length() == 1) return false;",
+        "if (s.length() < 2) return true;"
+      ],
+      "correct": 1,
+      "why": "空串中没有斜杠，应返回 false。单字符仍有可能是斜杠，需要检查后才能决定结果。",
+      "points": 2
+    },
+    {
+      "id": "mc61",
+      "type": "choice",
+      "title": "递归比较相邻项",
+      "week": 11,
+      "prompt": "What does rises(\"14235\") return?",
+      "code": "static int rises(String s) {\n    if (s.length() < 2) return 0;\n    int step = s.charAt(0) < s.charAt(1) ? 1 : 0;\n    return step + rises(s.substring(1));\n}",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 1,
+      "why": "每次比较相邻两个数字字符。1 到 4、2 到 3 和 3 到 5 递增，4 到 2 递减，共三次递增。",
+      "points": 2
+    },
+    {
+      "id": "mc62",
+      "type": "choice",
+      "title": "递归遍历数组",
+      "week": 11,
+      "prompt": "What does alt(new int[]{8, 3, 5, 1}, 1) return?",
+      "code": "static int alt(int[] a, int i) {\n    if (i == a.length) return 0;\n    return a[i] - alt(a, i + 1);\n}",
+      "options": [
+        "9",
+        "1",
+        "-1",
+        "-3"
+      ],
+      "correct": 2,
+      "why": "从下标 1 开始，递归回退时依次得到 1 − 0、5 − 1、3 − 4，最后返回 −1。",
+      "points": 2
+    },
+    {
+      "id": "mc63",
+      "type": "choice",
+      "title": "递归构造字符串",
+      "week": 11,
+      "prompt": "What does weave(\"abcde\") return?",
+      "code": "static String weave(String s) {\n    if (s.length() < 2) return s;\n    return s.substring(1, 2) + weave(s.substring(2)) + s.charAt(0);\n}",
+      "options": [
+        "bdeca",
+        "badce",
+        "edcba",
+        "acebd"
+      ],
+      "correct": 0,
+      "why": "外层把 b 放在开头，a 放在末尾。内层处理 cde 得到 dec，最终拼接成 bdeca。",
+      "points": 2
+    },
+    {
+      "id": "mc64",
+      "type": "choice",
+      "title": "递归调用次数",
+      "week": 11,
+      "prompt": "How many invocations occur in total, including the initial call check(45)?",
+      "code": "static boolean check(int n) {\n    if (n < 10) return true;\n    return n % 2 == 0 && check(n / 2);\n}",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 0,
+      "why": "45 是奇数，逻辑与左侧为假。短路求值直接跳过右侧递归调用，所以只有最初的一次调用。",
+      "points": 2
+    },
+    {
+      "id": "mc65",
+      "type": "choice",
+      "title": "递归参数变化",
+      "week": 11,
+      "prompt": "What does g(13) return?",
+      "code": "static int g(int n) {\n    if (n == 0) return 0;\n    return n % 2 + g(n / 2);\n}",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "correct": 3,
+      "why": "参数依次是 13、6、3、1、0。前四次除以 2 的余数为 1、0、1、1，和为 3。",
+      "points": 2
+    },
+    {
+      "id": "mc66",
+      "type": "choice",
+      "title": "实例与静态字段",
+      "week": 6,
+      "prompt": "What is printed by the last statement?",
+      "code": "class Ticket {\n    static int issued;\n    int number;\n    Ticket() { number = ++issued; }\n}\n// In main:\nTicket a = new Ticket();\nTicket b = new Ticket();\nSystem.out.print(a.number + \" \" + Ticket.issued);",
+      "options": [
+        "1 1",
+        "2 2",
+        "1 2",
+        "0 2"
+      ],
+      "correct": 2,
+      "why": "issued 由两个对象共享，构造时先自增后赋值。a.number 保存第一次的 1，创建 b 后类字段变成 2。",
+      "points": 2
+    },
+    {
+      "id": "mc67",
+      "type": "choice",
+      "title": "构造器重载",
+      "week": 6,
+      "prompt": "Which expression creates a Bundle with a total of 17 units?",
+      "code": "class Bundle {\n    private int units;\n    Bundle(int packs, int loose) { units = 5 * packs + loose; }\n    Bundle(int packs) { this(packs, 2); }\n}",
+      "options": [
+        "new Bundle(3)",
+        "new Bundle(17)",
+        "new Bundle(2, 3)",
+        "new Bundle()"
+      ],
+      "correct": 0,
+      "why": "单参数构造器向双参数构造器传入 3 和 2，得到 5 × 3 + 2 = 17。这里没有无参构造器。",
+      "points": 2
+    },
+    {
+      "id": "mc68",
+      "type": "choice",
+      "title": "方法传参",
+      "week": 6,
+      "prompt": "What is printed after change(c) returns?",
+      "code": "class Counter { int value = 3; }\n// In another class:\nstatic void change(Counter x) {\n    x.value++;\n    x = new Counter();\n    x.value += 5;\n}\n// In main:\nCounter c = new Counter();\nchange(c);\nSystem.out.print(c.value);",
+      "options": [
+        "3",
+        "8",
+        "9",
+        "4"
+      ],
+      "correct": 3,
+      "why": "参数 x 得到引用的副本。第一次自增修改了 c 指向的对象。随后 x 指向另一个对象，后一次加法只影响新对象。",
+      "points": 2
+    },
+    {
+      "id": "mc69",
+      "type": "choice",
+      "title": "封装与数组",
+      "week": 6,
+      "prompt": "Which replacement for the return statement lets callers read all current scores without letting them change the stored scores through the returned array?",
+      "code": "class Results {\n    private int[] scores = {8, 4, 6};\n    public int[] getScores() {\n        return scores;\n    }\n}",
+      "options": [
+        "return this.scores;",
+        "return scores.clone();",
+        "return new int[scores.length];",
+        "return (int[]) scores;"
+      ],
+      "correct": 1,
+      "why": "对 int[] 调用 clone() 会得到包含相同数值的新数组。this 和强制类型转换都保留原引用，直接 new 的数组则全是 0。",
+      "points": 2
+    },
+    {
+      "id": "mc70",
+      "type": "choice",
+      "title": "静态方法",
+      "week": 6,
+      "prompt": "Which expression can replace the comment so that read returns the value stored in its argument?",
+      "code": "class Meter {\n    private int value;\n    static int read(Meter m) {\n        return /* expression */;\n    }\n}",
+      "options": [
+        "this.value",
+        "Meter.value",
+        "m.value",
+        "value"
+      ],
+      "correct": 2,
+      "why": "静态方法没有当前对象，需要通过 m 访问实例字段。read 位于 Meter 类内部，因此可以读取 m 的私有字段。",
+      "points": 2
+    },
+    {
+      "id": "mc71",
+      "type": "choice",
+      "title": "对象输出",
+      "week": 6,
+      "prompt": "What is printed?",
+      "code": "class Point {\n    int x = 3;\n    public String toString() { return \"P\" + x; }\n}\n// In main:\nPoint p = new Point();\nString label = \"\" + p;\np.x++;\nSystem.out.print(label + \" \" + p);",
+      "options": [
+        "P3 P3",
+        "P3 P4",
+        "P4 P4",
+        "P4 P3"
+      ],
+      "correct": 1,
+      "why": "第一次拼接时调用 toString() 得到 P3 并保存为字符串。之后 x 变成 4，第二次拼接才生成 P4。",
+      "points": 2
+    },
+    {
+      "id": "mc72",
+      "type": "choice",
+      "title": "父类方法",
+      "week": 7,
+      "prompt": "What does new Parcel().cost() return?",
+      "code": "class Shipment {\n    int cost() { return 9; }\n}\nclass Parcel extends Shipment {\n    int cost() { return super.cost() * 2 - 3; }\n}",
+      "options": [
+        "15",
+        "9",
+        "18",
+        "The method calls itself indefinitely."
+      ],
+      "correct": 0,
+      "why": "super.cost() 执行父类的方法并返回 9，子类再计算 9 × 2 − 3。",
+      "points": 2
+    },
+    {
+      "id": "mc73",
+      "type": "choice",
+      "title": "初始化顺序",
+      "week": 7,
+      "prompt": "What is printed when new Child() is evaluated?",
+      "code": "class Parent {\n    Parent() { System.out.print(\"P\"); }\n}\nclass Child extends Parent {\n    Child() { this(1); System.out.print(\"C\"); }\n    Child(int n) { System.out.print(n); }\n}",
+      "options": [
+        "CP1",
+        "1PC",
+        "PC1",
+        "P1C"
+      ],
+      "correct": 3,
+      "why": "无参构造器先调用 Child(1)。后者隐式调用 Parent() 打印 P，再打印 1，返回无参构造器后打印 C。",
+      "points": 2
+    },
+    {
+      "id": "mc74",
+      "type": "choice",
+      "title": "访问范围",
+      "week": 7,
+      "prompt": "Both classes are in the same package. Which implementation of read() compiles and returns the stored code?",
+      "code": "class Card {\n    private int code = 7;\n    protected int getCode() { return code; }\n}\nclass Pass extends Card {\n    int read() { /* insert one statement */ }\n}",
+      "options": [
+        "return code;",
+        "return super.getCode();",
+        "return super.code;",
+        "return Card.getCode();"
+      ],
+      "correct": 1,
+      "why": "子类可以调用受保护的实例方法 getCode()。父类的私有字段不能直接访问，Card.getCode() 又把实例方法当成了静态方法。",
+      "points": 2
+    },
+    {
+      "id": "mc75",
+      "type": "choice",
+      "title": "方法选择",
+      "week": 7,
+      "prompt": "What is printed?",
+      "code": "class A {\n    String show(int n) { return \"A\"; }\n}\nclass B extends A {\n    String show(double n) { return \"B\"; }\n}\n// In main:\nB b = new B();\nSystem.out.print(b.show(2) + b.show(2.0));",
+      "options": [
+        "BB",
+        "AA",
+        "AB",
+        "BA"
+      ],
+      "correct": 2,
+      "why": "两个方法参数类型不同，形成重载。2 精确匹配继承来的 int 版本，2.0 精确匹配子类的 double 版本。",
+      "points": 2
+    },
+    {
+      "id": "mc76",
+      "type": "choice",
+      "title": "final 修饰符",
+      "week": 7,
+      "prompt": "Which declaration is legal inside B?",
+      "code": "class A {\n    public final int cost() { return 4; }\n}\nclass B extends A {\n    // insert one declaration here\n}",
+      "options": [
+        "public int cost(int n) { return n * cost(); }",
+        "public int cost() { return 8; }",
+        "public final int cost() { return 8; }",
+        "public static int cost() { return 8; }"
+      ],
+      "correct": 0,
+      "why": "final 阻止子类重写无参 cost()。增加 int 参数形成重载，新方法可以调用继承来的无参方法。",
+      "points": 2
+    },
+    {
+      "id": "mc77",
+      "type": "choice",
+      "title": "继承与调用",
+      "week": 7,
+      "prompt": "What does new Special().total() return?",
+      "code": "class Base {\n    int price() { return 5; }\n    int total() { return price() * 2; }\n}\nclass Special extends Base {\n    int price() { return 7; }\n    int total() { return super.total() + 1; }\n}",
+      "options": [
+        "10",
+        "11",
+        "14",
+        "15"
+      ],
+      "correct": 3,
+      "why": "super.total() 选中 Base 的方法体，其中 price() 仍对当前 Special 对象动态分派，得到 7。计算 7 × 2 + 1 得到 15。",
+      "points": 2
+    },
+    {
+      "id": "mc78",
+      "type": "choice",
+      "title": "引用类型",
+      "week": 8,
+      "prompt": "What happens at the last line?",
+      "code": "class Animal { void eat() { } }\nclass Cat extends Animal { void purr() { } }\n// In main:\nAnimal a = new Cat();\na.purr();",
+      "options": [
+        "Cat.purr() runs.",
+        "Compilation fails.",
+        "A ClassCastException is thrown.",
+        "Animal.eat() runs."
+      ],
+      "correct": 1,
+      "why": "编译器按变量的声明类型 Animal 查找可调用的方法。Animal 没有声明 purr()，因此这行代码无法编译。",
+      "points": 2
+    },
+    {
+      "id": "mc79",
+      "type": "choice",
+      "title": "类型转换",
+      "week": 8,
+      "prompt": "What happens when this code runs?",
+      "code": "class Animal { }\nclass Cat extends Animal { }\nclass Dog extends Animal { }\n// In main:\nAnimal a = new Dog();\nCat c = (Cat) a;\nSystem.out.print(c instanceof Cat);",
+      "options": [
+        "It prints true.",
+        "It prints false.",
+        "It throws ClassCastException.",
+        "The cast fails at compile time."
+      ],
+      "correct": 2,
+      "why": "从 Animal 到 Cat 的显式转换可以通过编译。运行时 a 实际指向 Dog，转换失败，打印语句没有机会执行。",
+      "points": 2
+    },
+    {
+      "id": "mc80",
+      "type": "choice",
+      "title": "抽象类",
+      "week": 8,
+      "prompt": "Which declaration can replace the comment?",
+      "code": "abstract class Shape {\n    abstract double area();\n}\n// insert one declaration here",
+      "options": [
+        "class A extends Shape { }",
+        "class B implements Shape { }",
+        "class C extends Shape { int area() { return 2; } }",
+        "abstract class D extends Shape { }"
+      ],
+      "correct": 3,
+      "why": "抽象子类可以把 area() 的实现留给后续具体子类。具体类需要实现该方法，且返回类型必须与 double 匹配。Shape 是类，要用 extends。",
+      "points": 2
+    },
+    {
+      "id": "mc81",
+      "type": "choice",
+      "title": "接口默认方法",
+      "week": 8,
+      "prompt": "What does new Invoice().charge() return?",
+      "code": "interface Fee {\n    default int rate() { return 3; }\n}\nclass Invoice implements Fee {\n    public int rate() { return 5; }\n    int charge() { return rate() + Fee.super.rate(); }\n}",
+      "options": [
+        "8",
+        "6",
+        "10",
+        "Compilation fails."
+      ],
+      "correct": 0,
+      "why": "rate() 调用 Invoice 重写后的版本得 5。Fee.super.rate() 明确调用直接父接口提供的默认实现得 3。",
+      "points": 2
+    },
+    {
+      "id": "mc82",
+      "type": "choice",
+      "title": "异常匹配",
+      "week": 8,
+      "prompt": "What happens when this method is compiled and then called?",
+      "code": "static void parse() {\n    try {\n        Integer.parseInt(\"x\");\n    } catch (RuntimeException ex) {\n        System.out.print(\"R\");\n    } catch (NumberFormatException ex) {\n        System.out.print(\"N\");\n    }\n}",
+      "options": [
+        "It prints N.",
+        "It prints R.",
+        "Compilation fails.",
+        "It prints RN."
+      ],
+      "correct": 2,
+      "why": "NumberFormatException 是 RuntimeException 的子类。前面的 catch 已经覆盖后面的异常类型，后一个分支不可达。应先捕获具体异常。",
+      "points": 2
+    },
+    {
+      "id": "mc83",
+      "type": "choice",
+      "title": "抛出异常",
+      "week": 8,
+      "prompt": "Which statement rejects a negative stock count by throwing an unchecked exception?",
+      "code": "static int restock(int current) {\n    if (current < 0) {\n        // insert one line\n    }\n    return Math.max(0, 12 - current);\n}",
+      "options": [
+        "throws new RuntimeException(\"negative\");",
+        "throw new RuntimeException(\"negative\");",
+        "return new RuntimeException(\"negative\");",
+        "throw new Exception(\"negative\");"
+      ],
+      "correct": 1,
+      "why": "throw 后跟具体异常对象。RuntimeException 属于非受检异常。throws 用于声明，返回异常对象与 int 不匹配，受检的 Exception 需要捕获或声明。",
+      "points": 2
+    },
+    {
+      "id": "mc84",
+      "type": "choice",
+      "title": "异常与返回值",
+      "week": 8,
+      "prompt": "What is printed by System.out.print(f(0))?",
+      "code": "static int f(int n) {\n    try {\n        return 12 / n;\n    } catch (ArithmeticException ex) {\n        return 7;\n    } finally {\n        System.out.print(\"F\");\n    }\n}",
+      "options": [
+        "F7",
+        "7F",
+        "F0",
+        "7"
+      ],
+      "correct": 0,
+      "why": "整数除零进入 catch，准备返回 7。方法返回给调用者之前先执行 finally 打印 F，外层 print 随后打印 7。",
+      "points": 2
+    },
+    {
+      "id": "mc85",
+      "type": "choice",
+      "title": "实现抽象方法",
+      "week": 8,
+      "prompt": "Which method completes the concrete class so that it returns the number of characters in any non-null input?",
+      "code": "abstract class Metric {\n    public abstract int measure(String text);\n}\nclass Length extends Metric {\n    // insert one method here\n}",
+      "options": [
+        "public void measure(String text) { }",
+        "public int measure(char[] text) { return text.length; }",
+        "protected int measure(String text) { return text.length(); }",
+        "public int measure(String text) { return text.length(); }"
+      ],
+      "correct": 3,
+      "why": "具体子类要实现父类声明的公开方法。返回类型为 int，参数类型为 String，访问范围也要保持 public。",
+      "points": 2
+    },
+    {
+      "id": "mc86",
+      "type": "choice",
+      "title": "回调顺序",
+      "week": 8,
+      "prompt": "What is printed by new Panel().run()?",
+      "code": "class Screen {\n    int value = 1;\n    void refresh() { value *= 2; }\n    void run() {\n        value += 3;\n        refresh();\n        System.out.print(value);\n    }\n}\nclass Panel extends Screen {\n    @Override void refresh() { value += 5; }\n}",
+      "options": [
+        "4",
+        "8",
+        "9",
+        "13"
+      ],
+      "correct": 2,
+      "why": "继承的 run 先把 value 从 1 改成 4。实际对象为 Panel，会调用子类的 refresh 再加 5，最后输出 9。",
+      "points": 2
+    },
+    {
+      "id": "mc87",
+      "type": "choice",
+      "title": "对象组合",
+      "week": 8,
+      "prompt": "Two displays must observe changes to the same temperature without static fields. Which expression makes b.sensor.value equal 21 after the assignment below?",
+      "code": "class Sensor { int value; }\nclass Display {\n    final Sensor sensor;\n    Display(Sensor sensor) { this.sensor = sensor; }\n}\n// In main:\nSensor s = new Sensor();\nDisplay a = new Display(s);\nDisplay b = /* expression */;\na.sensor.value = 21;",
+      "options": [
+        "new Display(s)",
+        "new Display(new Sensor())",
+        "new Display(null)",
+        "new Display(new Sensor()) { Sensor other = s; }"
+      ],
+      "correct": 0,
+      "why": "把同一传感器传给两个显示器后，二者的 sensor 访问同一对象。另设 other 字段不改变 b.sensor 的指向。",
+      "points": 2
+    },
+    {
+      "id": "mc88",
+      "type": "choice",
+      "title": "List 操作",
+      "week": 9,
+      "prompt": "What is printed?",
+      "code": "List<String> a = new ArrayList<>();\na.add(\"A\");\na.add(\"B\");\na.add(1, \"C\");\nString old = a.set(0, \"D\");\nSystem.out.print(old + \" \" + a);",
+      "options": [
+        "D [D, C, B]",
+        "A [D, C, B]",
+        "A [D, C]",
+        "D [A, C, B]"
+      ],
+      "correct": 1,
+      "why": "add(1, \"C\") 把 B 后移。set(0, \"D\") 替换下标 0 的元素，返回被替换的 A，长度保持为 3。",
+      "points": 2
+    },
+    {
+      "id": "mc89",
+      "type": "choice",
+      "title": "集合与引用",
+      "week": 9,
+      "prompt": "What is printed?",
+      "code": "List<String> a = new LinkedList<>();\na.add(\"A\");\nList<String> b = new ArrayList<>(a);\nList<String> c = a;\nb.add(\"B\");\nc.clear();\nSystem.out.print(a.size() + \" \" + b.size());",
+      "options": [
+        "1 2",
+        "0 0",
+        "1 1",
+        "0 2"
+      ],
+      "correct": 3,
+      "why": "b 是新列表，复制了 a 当时的元素。c 和 a 指向同一列表，清空 c 后 a 也为空，b 仍有两个元素。",
+      "points": 2
+    },
+    {
+      "id": "mc90",
+      "type": "choice",
+      "title": "集合运算",
+      "week": 9,
+      "prompt": "What is printed?",
+      "code": "Set<Integer> a = new HashSet<>(List.of(1, 2, 3));\nSet<Integer> b = new HashSet<>(List.of(2, 3, 4));\na.retainAll(b);\nb.removeAll(a);\nSystem.out.print(a.size() + \" \" + b.size());",
+      "options": [
+        "2 1",
+        "1 2",
+        "2 3",
+        "1 1"
+      ],
+      "correct": 0,
+      "why": "retainAll 把 a 改成两个集合的交集 {2, 3}。随后从 b 中移除这两个值，只剩 4。",
+      "points": 2
+    },
+    {
+      "id": "mc91",
+      "type": "choice",
+      "title": "Map 返回值",
+      "week": 9,
+      "prompt": "What is printed?",
+      "code": "Map<String, Integer> m = new HashMap<>();\nm.put(\"A\", 4);\nInteger old = m.put(\"A\", 8);\nm.put(\"B\", old + 1);\nSystem.out.print(m.get(\"A\") + m.get(\"B\"));",
+      "options": [
+        "9",
+        "12",
+        "13",
+        "17"
+      ],
+      "correct": 2,
+      "why": "同键再次 put 会返回之前的值 4，并把 A 更新为 8。B 得到 5，两个 Integer 自动拆箱后相加得到 13。",
+      "points": 2
+    },
+    {
+      "id": "mc92",
+      "type": "choice",
+      "title": "更新映射值",
+      "week": 9,
+      "prompt": "Which expression records the total length of all words under their last letter? For the input below the key e should have the value 7.",
+      "code": "Map<Character, Integer> m = new HashMap<>();\nfor (String s : List.of(\"ice\", \"blue\", \"oak\")) {\n    char k = s.charAt(s.length() - 1);\n    m.put(k, /* expression */);\n}",
+      "options": [
+        "m.getOrDefault(k, 1) + s.length()",
+        "m.getOrDefault(k, 0) + s.length()",
+        "s.length()",
+        "m.size() + s.length()"
+      ],
+      "correct": 1,
+      "why": "每个新键的累计长度从零开始。ice 和 blue 的末尾字母相同，长度分别为 3 和 4，累计为 7。",
+      "points": 2
+    },
+    {
+      "id": "mc93",
+      "type": "choice",
+      "title": "文件路径",
+      "week": 9,
+      "prompt": "The directory data exists and contains no file named log.txt. No other process changes the directory. What is printed?",
+      "code": "File f = new File(\"data/log.txt\");\nSystem.out.print(f.exists() + \" \" + f.getName());",
+      "options": [
+        "true data/log.txt",
+        "true log.txt",
+        "false data/log.txt",
+        "false log.txt"
+      ],
+      "correct": 3,
+      "why": "构造 File 对象只表示给定路径，没有在磁盘上创建文件。getName() 取得路径最后一段 log.txt。",
+      "points": 2
+    },
+    {
+      "id": "mc94",
+      "type": "choice",
+      "title": "文件写入",
+      "week": 9,
+      "prompt": "The file initially contains Z. Both writers successfully write and close. The default character encoding is UTF-8. What text remains in the file?",
+      "code": "// Enclosing method declares throws IOException.\nFile f = new File(\"log.txt\");\ntry (PrintWriter out = new PrintWriter(f)) {\n    out.print(\"A\");\n    out.print(\"B\");\n}\ntry (PrintWriter out = new PrintWriter(f)) {\n    out.print(\"C\");\n}",
+      "options": [
+        "ZABC",
+        "ABC",
+        "C",
+        "ZC"
+      ],
+      "correct": 2,
+      "why": "每次以 PrintWriter(File) 打开现有文件都会清空旧内容。第一个写入器留下 AB，第二个打开后重新写入 C。",
+      "points": 2
+    },
+    {
+      "id": "mc95",
+      "type": "choice",
+      "title": "文件读取",
+      "week": 9,
+      "prompt": "The text file has exactly two lines, blue sky and red sun. Both lines end with a newline. What is printed if reading succeeds?",
+      "code": "// Enclosing method declares throws IOException.\ntry (Scanner in = new Scanner(new File(\"colors.txt\"))) {\n    String first = in.next();\n    String rest = in.nextLine();\n    System.out.print(first + \"|\" + rest.trim() + \"|\" + in.next());\n}",
+      "options": [
+        "blue|sky|red",
+        "blue sky|red sun|",
+        "blue||sky",
+        "blue|red|sun"
+      ],
+      "correct": 0,
+      "why": "next() 按空白分隔读取 blue。nextLine() 取第一行剩余部分，trim() 后得到 sky。下一次 next() 读取第二行开头的 red。",
+      "points": 2
+    },
+    {
+      "id": "mc96",
+      "type": "choice",
+      "title": "场景图",
+      "week": 10,
+      "prompt": "A JavaFX application already has a Stage named window, a Pane named root and a Button named save. Which sequence puts the button in the pane and displays the window?",
+      "code": "",
+      "options": [
+        "root.getChildren().add(save); window.setScene(root); window.show();",
+        "root.getChildren().add(save); window.setScene(new Scene(root)); window.show();",
+        "window.getChildren().add(save); window.setScene(new Scene(root)); window.show();",
+        "root.getChildren().add(save); new Scene(root); window.show();"
+      ],
+      "correct": 1,
+      "why": "按钮加入面板的子节点列表，面板成为 Scene 的根节点，再把 Scene 安装到 Stage 上并调用 show()。单独构造 Scene 不会把它关联到窗口。",
+      "points": 2
+    },
+    {
+      "id": "mc97",
+      "type": "choice",
+      "title": "应用入口",
+      "week": 10,
+      "prompt": "Which method must a concrete direct subclass of javafx.application.Application implement?",
+      "code": "",
+      "options": [
+        "public void init(Stage stage)",
+        "public void start(Scene scene)",
+        "public static void start(Stage stage)",
+        "public void start(Stage stage)"
+      ],
+      "correct": 3,
+      "why": "JavaFX 启动器把主舞台作为实参传给实例方法 start(Stage)。签名中的参数类型是 Stage，方法返回 void。",
+      "points": 2
+    },
+    {
+      "id": "mc98",
+      "type": "choice",
+      "title": "布局",
+      "week": 10,
+      "prompt": "A label should be centered over a circle, and the pair should sit beside a button in a single row. Which layout matches this arrangement using default alignment inside the pair?",
+      "code": "",
+      "options": [
+        "new HBox(new StackPane(circle, label), button)",
+        "new StackPane(new HBox(circle, label), button)",
+        "new VBox(new StackPane(circle, label), button)",
+        "new HBox(new VBox(circle, label), button)"
+      ],
+      "correct": 0,
+      "why": "StackPane 默认居中叠放圆和标签，后加入的标签在上层。外面的 HBox 把这一组和按钮横向排列。",
+      "points": 2
+    },
+    {
+      "id": "mc99",
+      "type": "choice",
+      "title": "坐标与属性",
+      "week": 10,
+      "prompt": "A line starts at (0, 0). The pane is initially 200 × 100 and later resizes to 400 × 300. Where is the endpoint after the resize?",
+      "code": "line.setEndX(pane.getWidth());\nline.endYProperty().bind(pane.heightProperty());",
+      "options": [
+        "(400, 300)",
+        "(400, 100)",
+        "(200, 300)",
+        "(200, 100)"
+      ],
+      "correct": 2,
+      "why": "setEndX 只拷贝当时的宽度 200。endY 绑定高度属性，面板调整大小后会跟随更新到 300。",
+      "points": 2
+    },
+    {
+      "id": "mc100",
+      "type": "choice",
+      "title": "图形绘制",
+      "week": 10,
+      "prompt": "A Polygon and a Polyline use the same three non-collinear points A, B and C in that order. Both have transparent fill and a visible stroke. Which segment is drawn by the Polygon alone?",
+      "code": "",
+      "options": [
+        "A to B",
+        "C to A",
+        "B to C",
+        "No segment differs."
+      ],
+      "correct": 1,
+      "why": "Polygon 自动从末点连回起点。Polyline 只连接相邻输入点，描边包含 AB 和 BC。透明填充排除了填充区域的干扰。",
+      "points": 2
+    },
+    {
+      "id": "mc101",
+      "type": "choice",
+      "title": "事件处理器",
+      "week": 10,
+      "prompt": "The label initially reads X. What does it show after one button click?",
+      "code": "button.setOnAction(e -> label.setText(label.getText() + \"A\"));\nbutton.setOnAction(e -> label.setText(label.getText() + \"B\"));",
+      "options": [
+        "XAB",
+        "XBA",
+        "XA",
+        "XB"
+      ],
+      "correct": 3,
+      "why": "setOnAction 为同一个属性设置处理器。第二次设置替换第一次的处理器，点击时只在 X 后追加 B。",
+      "points": 2
+    },
+    {
+      "id": "mc102",
+      "type": "choice",
+      "title": "评估偏差",
+      "week": 12,
+      "prompt": "A speech model reports 95% accuracy overall, but few recordings came from speakers with regional accents. Which next step most directly checks for uneven performance?",
+      "code": "",
+      "options": [
+        "Collect relevant samples and compare error rates across accent groups.",
+        "Publish the overall average with more decimal places.",
+        "Use only recordings from the largest group.",
+        "Count the number of words in the training set."
+      ],
+      "correct": 0,
+      "why": "增加代表性样本并分别计算各组错误率，才能检验总体平均数是否掩盖部分群体的较差体验。",
+      "points": 2
+    },
+    {
+      "id": "mc103",
+      "type": "choice",
+      "title": "发布责任",
+      "week": 12,
+      "prompt": "A team uses a code assistant. Its policy requires a named human to authorize production changes after review. Which action satisfies that requirement?",
+      "code": "",
+      "options": [
+        "The tool marks its own patch as safe.",
+        "The build system automatically publishes every passing commit.",
+        "An authorized maintainer reviews the evidence and records a release decision.",
+        "A reviewer comments only on formatting."
+      ],
+      "correct": 2,
+      "why": "题设要求由获授权的人员作发布决定并留下记录。工具评价、构建成功或格式检查都无法独立完成这一职责。",
+      "points": 2
+    },
+    {
+      "id": "mc104",
+      "type": "choice",
+      "title": "数据最小化",
+      "week": 12,
+      "prompt": "A weather widget only needs a city name to return a local forecast. What design best limits collection of personal location data?",
+      "code": "",
+      "options": [
+        "Continuously log GPS coordinates.",
+        "Let users enter a city without collecting precise coordinates.",
+        "Upload the complete location history each day.",
+        "Store a permanent record of all routes."
+      ],
+      "correct": 1,
+      "why": "城市名称已经足够查询天气。允许直接填写城市可以避免额外收集精确位置和出行记录。",
+      "points": 2
+    },
+    {
+      "id": "mc105",
+      "type": "choice",
+      "title": "环境影响",
+      "week": 12,
+      "prompt": "After a price cut, energy per request falls by 40% and monthly requests double. Other energy use is excluded. How does total monthly request energy change?",
+      "code": "",
+      "options": [
+        "It falls by 40%.",
+        "It falls by 20%.",
+        "It stays the same.",
+        "It rises by 20%."
+      ],
+      "correct": 3,
+      "why": "单次能耗降到原来的 60%，请求量增加到两倍，总能耗为原来的 1.2 倍。这说明使用规模的扩大可以抵消效率提升。",
+      "points": 2
+    },
+    {
+      "id": "mc106",
+      "type": "choice",
+      "title": "评估范围",
+      "week": 12,
+      "prompt": "A team already measures electricity and cooling water for training and inference. Which evidence would extend its assessment to both upstream labor and end-of-life material impacts?",
+      "code": "",
+      "options": [
+        "Reviewer hours and monthly user growth",
+        "Chip manufacturing energy and server uptime",
+        "Data-labeler working conditions and hardware disposal records",
+        "Training duration and regional electricity prices"
+      ],
+      "correct": 2,
+      "why": "数据标注人员的工作条件覆盖上游劳动，设备处置记录覆盖硬件生命周期末端。两者都在原先的运行能耗统计范围之外。",
+      "points": 2
+    },
+    {
+      "id": "mc107",
+      "type": "choice",
+      "title": "停用条件",
+      "week": 12,
+      "prompt": "A pilot pauses automatically when an error threshold is crossed. A named incident lead switches users to a staffed service and informs them. Which additional requirement most directly defines when automated service may resume?",
+      "code": "",
+      "options": [
+        "A test demonstrating that the corrected service meets approved limits",
+        "A list of employees authorized to pause the pilot",
+        "A notice explaining how to use the staffed service",
+        "A dashboard showing the time that the pause began"
+      ],
+      "correct": 0,
+      "why": "触发阈值、负责人和替代服务已经明确。恢复自动服务还需要验证修复结果，用事先批准的限值判断系统是否具备重启条件。",
+      "points": 2
+    },
+    {
+      "id": "ratio",
+      "title": "逐行读取两个整数并计算商",
+      "week": 2,
+      "prompt": "Read two integers, one per line, from standard input. The second is nonzero. Convert each full line to int and print the quotient using double precision. For 7 and 2 print 3.5.",
+      "code": "import java.util.Scanner;\n\nclass Ratio {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(①);\n        String line = in.②();\n        int a = Integer.③(line);\n        int b = Integer.④(in.nextLine());\n        double result = ⑤ a / b;\n        System.out.println(result);\n    }\n}",
+      "answers": [
+        [
+          "System.in",
+          "java.lang.System.in"
+        ],
+        [
+          "nextLine"
+        ],
+        [
+          "parseInt",
+          "valueOf"
+        ],
+        [
+          "parseInt",
+          "valueOf"
+        ],
+        [
+          "(double)"
+        ]
+      ],
+      "reasons": [
+        "System.in 是 Java 的标准输入流，两个数共用一个 Scanner。",
+        "nextLine() 读取整行并返回 String。",
+        "Integer.parseInt(line) 把十进制文本转换为 int，valueOf 的结果也可自动拆箱。",
+        "第二次 nextLine() 读取下一行，可以直接把返回值传给 parseInt。",
+        "先把 a 转为 double 再做除法才能保留小数，直接计算 7 / 2 只得到 3。"
+      ],
+      "type": "gap",
+      "points": 15
+    },
+    {
+      "id": "batches",
+      "title": "按批次统计数量",
+      "week": 4,
+      "prompt": "Given an array of nonnegative item counts, sum the counts that are exact multiples of 6. For {6, 5, 12}, return 18. In gap 4 use a decimal integer literal.",
+      "code": "public static int fullCases(int[] counts) {\n    int sum = 0;\n    for (int i = ①; ②; i++) {\n        int value = counts[i];\n        if (value ③ ④ == 0) {\n            sum += ⑤;\n        }\n    }\n    return sum;\n}",
+      "answers": [
+        [
+          "0"
+        ],
+        [
+          "i < counts.length",
+          "i <= counts.length - 1",
+          "counts.length > i",
+          "counts.length - 1 >= i",
+          "i != counts.length",
+          "counts.length != i"
+        ],
+        [
+          "%"
+        ],
+        [
+          "6"
+        ],
+        [
+          "value",
+          "counts[i]"
+        ]
+      ],
+      "reasons": [
+        "从第一个元素的下标 0 开始。",
+        "下标应小于数组长度，空数组会直接跳过循环。",
+        "求余运算符 % 可用于检查整除关系。",
+        "检查是否能分成每组 6 件，所以使用 6 作除数。",
+        "满足条件时加入这一批的完整数量。"
+      ],
+      "type": "gap",
+      "points": 15
+    },
+    {
+      "id": "extract",
+      "title": "截取标签内容",
+      "week": 5,
+      "prompt": "Extract the text after the first opening bracket [ and before the last closing bracket ] in a non-null string. Return an empty string if either bracket is missing or the closing bracket comes first. Use the missing-index integer literal in gap 3.",
+      "code": "public static String extract(String text) {\n    int left = text.①('[');\n    int right = text.②(']');\n    if (left == ③ || right <= left) {\n        return \"\";\n    }\n    return text.④(left + 1, ⑤);\n}",
+      "answers": [
+        [
+          "indexOf"
+        ],
+        [
+          "lastIndexOf"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "substring"
+        ],
+        [
+          "right"
+        ]
+      ],
+      "reasons": [
+        "indexOf 从左向右找第一个左方括号。",
+        "lastIndexOf 找到最后一个右方括号。",
+        "未找到左方括号时下标为 −1。若仅缺少右方括号，right <= left 也会成立。",
+        "substring 允许给出截取的起止下标。",
+        "结束下标不包含在结果内，传入 right 可以排除右方括号。"
+      ],
+      "type": "gap",
+      "points": 15
+    },
+    {
+      "id": "stock",
+      "title": "扩展库存扣减操作",
+      "week": 7,
+      "prompt": "A bin starts with three parts. Let subclasses in other packages read the stock field directly without making it public. Override take() to call the parent implementation once and count each transition from positive stock to an empty bin. Use an integer literal in gap 5.",
+      "code": "class Bin {\n    ① int stock = 3;\n\n    public void take() {\n        if (stock > 0) stock--;\n    }\n}\n\nclass TrackedBin extends Bin {\n    private int emptied = 0;\n\n    @Override\n    ② void ③() {\n        int before = stock;\n        ④.take();\n        if (before > 0 && stock == ⑤) {\n            emptied++;\n        }\n    }\n}",
+      "answers": [
+        [
+          "protected"
+        ],
+        [
+          "public"
+        ],
+        [
+          "take"
+        ],
+        [
+          "super"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "reasons": [
+        "protected 允许不同包的子类直接访问自身继承的字段。",
+        "父类方法为 public，重写时必须保留其访问范围。",
+        "方法名和参数列表要与父类的 take() 相同。",
+        "用 super.take() 执行父类的扣减操作。",
+        "库存从正数变成 0 才计数。before > 0 可避免重复计数。"
+      ],
+      "type": "gap",
+      "points": 10
+    },
+    {
+      "id": "group",
+      "title": "按末尾字符统计词频",
+      "week": 9,
+      "prompt": "For each final character, count the number of non-empty words ending in it. All words are non-null and non-empty. Preserve case. For [\"at\", \"it\", \"as\"], the counts are t → 2 and s → 1. Use the name of the String method in gap 2.",
+      "code": "import java.util.*;\n\nclass Endings {\n    static Map<Character, Integer> count(List<String> words) {\n        Map<①, Integer> result = new HashMap<>();\n        for (String word : words) {\n            char key = word.②(word.length() - 1);\n            int value = 1;\n            if (result.③(key)) {\n                value += result.④(key);\n            }\n            result.⑤(key, value);\n        }\n        return result;\n    }\n}",
+      "answers": [
+        [
+          "Character",
+          "java.lang.Character"
+        ],
+        [
+          "charAt"
+        ],
+        [
+          "containsKey"
+        ],
+        [
+          "get"
+        ],
+        [
+          "put"
+        ]
+      ],
+      "reasons": [
+        "泛型参数要使用引用类型，char 对应 Character。",
+        "charAt 取得指定下标的字符，最后一个下标是长度减一。",
+        "containsKey 判断这个尾字符是否已经登记。",
+        "get 读出旧次数，加上当前单词贡献的 1。",
+        "put 把新次数写回映射。"
+      ],
+      "type": "gap",
+      "points": 15
+    },
+    {
+      "id": "receipt",
+      "title": "精确输出两行购物小票",
+      "week": 1,
+      "prompt": "Use item, price and fee to print exactly two lines. The first line contains \"Java\" including both double quotes. The second line contains Total: 13, where the total is the sum of the two charges.",
+      "code": "public static void main(String[] args) {\n    ① item = \"Java\";\n    int price = 10;\n    int fee = 3;\n    System.out.②(\"③\" + item);\n    System.out.④(\"\\\"\");\n    System.out.println(\"Total: \" + (⑤));\n}",
+      "answers": [
+        [
+          "String",
+          "java.lang.String",
+          "var"
+        ],
+        [
+          "print",
+          "printf",
+          "format"
+        ],
+        [
+          "\\\""
+        ],
+        [
+          "println"
+        ],
+        [
+          "price + fee",
+          "fee + price",
+          "(price + fee)",
+          "(fee + price)"
+        ]
+      ],
+      "reasons": [
+        "双引号中的 Java 是 String 字面量。",
+        "print 输出内容后保留当前行，右双引号才能紧跟商品名。",
+        "在 Java 字符串中，反斜杠与双引号组成的转义序列表示一个双引号字符。",
+        "println 输出右双引号后结束第一行。",
+        "先在括号内计算两个整数的和，再与前面的文本拼接，得到 Total: 13。"
+      ],
+      "type": "gap",
+      "points": 10
+    },
+    {
+      "id": "binary",
+      "title": "统计二进制中 1 的个数",
+      "week": 3,
+      "prompt": "Count the number of 1 bits in a nonnegative int using integer division by 2. For 13 (binary 1101) return 3. Use an integer literal in gaps 1 and 5.",
+      "code": "public static int countBits(int n) {\n    int ones = ①;\n    while (②) {\n        if (n ③ 2 == 1) {\n            ④;\n        }\n        n /= ⑤;\n    }\n    return ones;\n}",
+      "answers": [
+        [
+          "0"
+        ],
+        [
+          "n > 0",
+          "n != 0",
+          "0 < n",
+          "0 != n",
+          "n >= 1",
+          "1 <= n"
+        ],
+        [
+          "%"
+        ],
+        [
+          "ones++",
+          "++ones",
+          "ones += 1",
+          "ones = ones + 1",
+          "ones = 1 + ones"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "reasons": [
+        "尚未检查任何位时计数为 0。",
+        "n 变成 0 后已没有需要处理的有效位。",
+        "非负整数对 2 求余得到最低位。",
+        "每遇到一个 1，计数就加一。",
+        "整数除以 2 可移除刚处理的最低位。"
+      ],
+      "type": "gap",
+      "points": 15
+    },
+    {
+      "id": "pixel",
+      "title": "用构造器初始化像素坐标",
+      "week": 6,
+      "prompt": "Keep both fields private. Make the no-argument constructor delegate to the two-argument constructor with coordinates (4, 7). Return the stored horizontal coordinate.",
+      "code": "class Pixel {\n    ① int x, y;\n\n    public ②() {\n        ③;\n    }\n\n    public Pixel(int x, int y) {\n        ④.x = x;\n        this.y = y;\n    }\n\n    public int getX() {\n        return ⑤;\n    }\n}",
+      "answers": [
+        [
+          "private"
+        ],
+        [
+          "Pixel"
+        ],
+        [
+          "this(4, 7)"
+        ],
+        [
+          "this"
+        ],
+        [
+          "x",
+          "this.x"
+        ]
+      ],
+      "reasons": [
+        "private 把字段的直接访问限制在类内。",
+        "构造器与类同名。",
+        "this(4, 7) 调用同一类的双参构造器。",
+        "同名参数会遮蔽字段，this.x 指向当前对象的字段。",
+        "getX 没有同名参数，直接返回 x 即可。"
+      ],
+      "type": "gap",
+      "points": 10
+    },
+    {
+      "id": "overload",
+      "title": "重载方法并处理非法输入",
+      "week": 8,
+      "prompt": "Implement the square overload by calling the rectangle overload. Reject a negative side. In run, catch exactly the exception thrown by area and return -1.",
+      "code": "class Area {\n    static int ①(int side) {\n        return ②;\n    }\n\n    static int area(int width, int height) {\n        if (width < 0 || height < 0) {\n            ③ new IllegalArgumentException(\"Negative side\");\n        }\n        return width * height;\n    }\n\n    static int run(int side) {\n        try {\n            return area(side);\n        } ④ (⑤ ex) {\n            return -1;\n        }\n    }\n}",
+      "answers": [
+        [
+          "area"
+        ],
+        [
+          "area(side, side)",
+          "Area.area(side, side)"
+        ],
+        [
+          "throw"
+        ],
+        [
+          "catch"
+        ],
+        [
+          "IllegalArgumentException",
+          "java.lang.IllegalArgumentException"
+        ]
+      ],
+      "reasons": [
+        "两个方法同名而参数列表不同，构成方法重载。",
+        "正方形的宽和高都等于 side，传两个实参会选中双参版本。",
+        "throw 抛出一个具体的异常对象，throws 用在方法声明中。",
+        "catch 块处理 try 中抛出的匹配异常。",
+        "捕获 IllegalArgumentException 即可处理非法边长，其他类型的异常可以继续传播。"
+      ],
+      "type": "gap",
+      "points": 10
+    },
+    {
+      "id": "lines",
+      "title": "读取文件并统计非空行",
+      "week": 9,
+      "prompt": "Count lines with positive length, including lines of spaces. Read the file line by line and declare the specific checked exception for a missing file.",
+      "code": "import java.io.*;\nimport java.util.Scanner;\n\nclass LineCounter {\n    static int countLines(String filename) ① ② {\n        int count = 0;\n        try (Scanner input = new Scanner(new ③(filename))) {\n            while (input.④()) {\n                String line = input.⑤();\n                if (!line.isEmpty()) {\n                    count++;\n                }\n            }\n        }\n        return count;\n    }\n}",
+      "answers": [
+        [
+          "throws"
+        ],
+        [
+          "FileNotFoundException",
+          "java.io.FileNotFoundException"
+        ],
+        [
+          "File",
+          "java.io.File"
+        ],
+        [
+          "hasNextLine"
+        ],
+        [
+          "nextLine"
+        ]
+      ],
+      "reasons": [
+        "throws 放在方法签名中，声明可能传播给调用方的异常。",
+        "使用 File 打开 Scanner 时，文件不存在可能触发 FileNotFoundException。",
+        "new File(filename) 表示路径，直接向 Scanner 传入字符串会让它读取字符串本身。",
+        "hasNextLine() 判断是否还有下一行，包括空行和只有空格的行。",
+        "nextLine() 读取完整的一行并移除行尾分隔符，行内空格会保留。"
+      ],
+      "type": "gap",
+      "points": 10
+    },
+    {
+      "id": "center",
+      "title": "让圆心随窗口缩放保持居中",
+      "week": 10,
+      "prompt": "Show the circle in the centre of its pane. Keep it centred after each resize.",
+      "code": "import javafx.application.*;\nimport javafx.scene.Scene;\nimport javafx.scene.layout.Pane;\nimport javafx.scene.shape.Circle;\nimport javafx.stage.*;\n\npublic class CenteredCircle extends ① {\n    @Override\n    public void ②(③ stage) {\n        Pane pane = new Pane();\n        Circle dot = new Circle(20);\n        dot.centerXProperty().bind(pane.④().divide(2));\n        dot.centerYProperty().bind(pane.⑤().divide(2));\n        pane.getChildren().add(dot);\n        stage.setScene(new Scene(pane, 300, 200));\n        stage.show();\n    }\n}",
+      "answers": [
+        [
+          "Application",
+          "javafx.application.Application"
+        ],
+        [
+          "start"
+        ],
+        [
+          "Stage",
+          "javafx.stage.Stage"
+        ],
+        [
+          "widthProperty"
+        ],
+        [
+          "heightProperty"
+        ]
+      ],
+      "reasons": [
+        "JavaFX 应用继承 Application，由运行环境管理生命周期。",
+        "start 是 JavaFX 调用的入口回调，用于搭建界面。",
+        "Stage 表示顶层窗口，Scene 承载窗口里的内容。",
+        "widthProperty() 提供可观察的宽度属性，除以二后绑定到横坐标。",
+        "heightProperty() 提供可观察的高度属性，高度变化时纵坐标也会自动变化。"
+      ],
+      "type": "gap",
+      "points": 10
+    },
+    {
+      "id": "digitCount",
+      "title": "递归统计数字字符",
+      "week": 11,
+      "prompt": "Use recursion to count decimal digits in a non-null ASCII string. For \"x9-3\" return 2. In gaps 2 and 4 use integer literals.",
+      "code": "public static int countDigits(String s) {\n    if (①) {\n        return ②;\n    }\n    if (Character.isDigit(③)) {\n        return ④ + countDigits(s.substring(1));\n    }\n    return countDigits(⑤);\n}",
+      "answers": [
+        [
+          "s.isEmpty()",
+          "s.length() == 0",
+          "0 == s.length()",
+          "s.equals(\"\")",
+          "\"\".equals(s)",
+          "s.length() < 1",
+          "s.length() <= 0",
+          "s.length()==0L",
+          "s.compareTo(\"\")==0",
+          "s.isBlank()"
+        ],
+        [
+          "0"
+        ],
+        [
+          "s.charAt(0)",
+          "s.codePointAt(0)",
+          "s.toCharArray()[0]"
+        ],
+        [
+          "1"
+        ],
+        [
+          "s.substring(1)",
+          "s.substring(1, s.length())"
+        ]
+      ],
+      "reasons": [
+        "先判断是否已到空串，再访问首字符。全为空白字符的字符串也可以直接返回零。",
+        "空串里有零个数字。",
+        "charAt(0) 取得首字符，适合传给 Character.isDigit。",
+        "当前字符是数字时贡献 1。",
+        "跳过首字符，把剩余部分传给下一次调用。"
+      ],
+      "type": "gap",
+      "points": 15
+    },
+    {
+      "id": "firstTag",
+      "type": "gap",
+      "title": "提取第一个有效标签",
+      "week": 5,
+      "code": "public static String firstTag(String[] values) {\n    for (int i = 0; ①; i++) {\n        String s = values[i];\n        if (s == null || ②) {\n            continue;\n        }\n        if (③ == '[' && ④ == ']') {\n            return ⑤;\n        }\n    }\n    return \"\";\n}",
+      "prompt": "Fill the five gaps. Scan a non-null array from left to right. Return the text inside the first string of length at least 3 that starts with '[' and ends with ']'. Skip null entries. Only the two outer characters matter. Return \"\" if no string qualifies.\nExample: {null, \"[]\", \"[ab]\", \"[x]\"} → \"ab\".",
+      "answers": [
+        [
+          "i < values.length",
+          "i != values.length",
+          "i <= values.length-1",
+          "values.length > i"
+        ],
+        [
+          "s.length() < 3",
+          "s.length() <= 2",
+          "3 > s.length()"
+        ],
+        [
+          "s.charAt(0)"
+        ],
+        [
+          "s.charAt(s.length()-1)"
+        ],
+        [
+          "s.substring(1,s.length()-1)"
+        ]
+      ],
+      "reasons": [
+        "数组下标从 0 到 length - 1。",
+        "至少三个字符才能含有非空内容。",
+        "首个字符的下标为零。",
+        "最后一个字符的下标是长度减一。",
+        "截取右边界不包含在结果内。"
+      ],
+      "points": 15
+    },
+    {
+      "id": "product",
+      "type": "gap",
+      "title": "为商品标签添加规格",
+      "week": 7,
+      "code": "class Label {\n    private String name;\n\n    public Label(String name) {\n        this.name = name;\n    }\n\n    public String text() {\n        return name;\n    }\n}\n\nclass SizeLabel ① Label {\n    private int size;\n\n    public SizeLabel(String name, int size) {\n        ②;\n        ③.size = size;\n    }\n\n    @④\n    public String text() {\n        return ⑤ + \" \" + size + \"mm\";\n    }\n}",
+      "prompt": "Keep the fields private. SizeLabel extends Label and must reuse its constructor and text() method. Use the standard override annotation. For new SizeLabel(\"Tape\", 8), text() should return \"Tape 8mm\".",
+      "answers": [
+        [
+          "extends"
+        ],
+        [
+          "super(name)"
+        ],
+        [
+          "this"
+        ],
+        [
+          "Override",
+          "java.lang.Override"
+        ],
+        [
+          "super.text()"
+        ]
+      ],
+      "reasons": [
+        "extends 声明类的继承关系。",
+        "父类只提供有参构造器，需传入名称。",
+        "this.size 表示对象字段。",
+        "Override 注解由编译器检查重写关系。",
+        "super.text() 取得父类封装的商品名称，再追加规格。"
+      ],
+      "points": 10
+    },
+    {
+      "id": "supp0",
+      "type": "choice",
+      "week": 1,
+      "title": "十六进制颜色",
+      "prompt": "How many distinct colours can be represented if each of R, G and B has 8 independent bits?",
+      "code": "",
+      "options": [
+        "256",
+        "768",
+        "65,536",
+        "16,777,216"
+      ],
+      "correct": 3,
+      "why": "每个通道有 256 种取值。三个通道独立组合得到 256³ 种。",
+      "points": 2
+    },
+    {
+      "id": "supp1",
+      "type": "choice",
+      "week": 1,
+      "title": "十六进制字面量",
+      "prompt": "What is printed?",
+      "code": "int x = 0x2A;\nSystem.out.print(x);",
+      "options": [
+        "42",
+        "2A",
+        "32",
+        "Compilation fails."
+      ],
+      "correct": 0,
+      "why": "0x 表示十六进制，A 表示 10，所以 2 × 16 + 10 = 42。",
+      "points": 2
+    },
+    {
+      "id": "supp2",
+      "type": "choice",
+      "week": 1,
+      "title": "ASCII 与字符运算",
+      "prompt": "Given that the code for A is 65, what is printed?",
+      "code": "char c = 'A';\nSystem.out.print((c + 1) + \" \" + (char)(c + 1));",
+      "options": [
+        "B B",
+        "66 B",
+        "A1 B",
+        "66 66"
+      ],
+      "correct": 1,
+      "why": "char 与 int 相加时按 int 运算，得到 66。强转回 char 才会得到 B。",
+      "points": 2
+    },
+    {
+      "id": "supp3",
+      "type": "choice",
+      "week": 1,
+      "title": "注释与字符串",
+      "prompt": "What is printed?",
+      "code": "int x = 2; // x++;\n/* x *= 5; */\nSystem.out.print(\"//\" + x);",
+      "options": [
+        "2",
+        "//10",
+        "//2",
+        "No output"
+      ],
+      "correct": 2,
+      "why": "引号外的两处更新都在注释内。字符串中的两个斜杠是正常输出。",
+      "points": 2
+    },
+    {
+      "id": "supp4",
+      "type": "choice",
+      "week": 2,
+      "title": "浮点零与非数值",
+      "prompt": "What is printed?",
+      "code": "System.out.println(1.0 / 0.0 + \" \" + Math.sqrt(-1));",
+      "options": [
+        "ArithmeticException",
+        "Infinity NaN",
+        "Infinity -1.0",
+        "NaN NaN"
+      ],
+      "correct": 1,
+      "why": "浮点数 1.0 除以正零得到正无穷，负数的实数平方根返回 NaN。",
+      "points": 2
+    },
+    {
+      "id": "supp5",
+      "type": "choice",
+      "week": 2,
+      "title": "逻辑运算优先级",
+      "prompt": "What is printed?",
+      "code": "boolean a = true, b = false;\nSystem.out.print(a || b && !a);",
+      "options": [
+        "true",
+        "false",
+        "1",
+        "Compilation fails."
+      ],
+      "correct": 0,
+      "why": "逻辑非优先于与，与优先于或。左侧 a 为真，整个或表达式为真。",
+      "points": 2
+    },
+    {
+      "id": "supp6",
+      "type": "choice",
+      "week": 2,
+      "title": "单步调试",
+      "prompt": "While paused at a call to your own method, which command normally lets you examine its first executable statement?",
+      "code": "",
+      "options": [
+        "Step Out",
+        "Resume",
+        "Step Into",
+        "Step Over"
+      ],
+      "correct": 2,
+      "why": "Step Into 进入被调用方法。Step Over 在当前层执行完调用。",
+      "points": 2
+    },
+    {
+      "id": "supp7",
+      "type": "choice",
+      "week": 2,
+      "title": "整数溢出",
+      "prompt": "What is printed?",
+      "code": "int x = 2147483647;\nlong y = x + 1;\nSystem.out.print(y);",
+      "options": [
+        "2147483648",
+        "ArithmeticException",
+        "0",
+        "-2147483648"
+      ],
+      "correct": 3,
+      "why": "右侧先按 int 执行加法并发生溢出，随后才拓宽为 long。将 1 写为 1L 可先拓宽。",
+      "points": 2
+    },
+    {
+      "id": "supp8",
+      "type": "choice",
+      "week": 3,
+      "title": "条件运算符",
+      "prompt": "What is printed?",
+      "code": "int x = 5;\nint y = x > 3 ? x++ : ++x;\nSystem.out.print(x + \" \" + y);",
+      "options": [
+        "6 5",
+        "5 6",
+        "6 6",
+        "5 5"
+      ],
+      "correct": 0,
+      "why": "条件为真，只计算 x++。表达式的值为 5，x 更新成 6。",
+      "points": 2
+    },
+    {
+      "id": "supp9",
+      "type": "choice",
+      "week": 3,
+      "title": "循环终止条件",
+      "prompt": "For which initial value does this loop never finish?",
+      "code": "while (n != 1) { n /= 2; } // n is an int",
+      "options": [
+        "8",
+        "5",
+        "0",
+        "1"
+      ],
+      "correct": 2,
+      "why": "0 除以 2 始终为 0。正整数每次整除，最终会到达 1。",
+      "points": 2
+    },
+    {
+      "id": "supp10",
+      "type": "choice",
+      "week": 4,
+      "title": "不规则二维数组",
+      "prompt": "What is printed?",
+      "code": "int[][] a = {{3}, {2, 8, 4}, {7, 9}};\nSystem.out.print(a.length + a[1].length + a[2][0]);",
+      "options": [
+        "12",
+        "13",
+        "16",
+        "ArrayIndexOutOfBoundsException"
+      ],
+      "correct": 1,
+      "why": "外层数组有 3 行。下标 1 的行长为 3，下标 2 的行以 7 开头，三者相加得到 13。",
+      "points": 2
+    },
+    {
+      "id": "supp11",
+      "type": "choice",
+      "week": 4,
+      "title": "二维数组浅复制",
+      "prompt": "What is printed?",
+      "code": "int[][] a = {{1}, {2}};\nint[][] b = a.clone();\nb[0][0] = 8;\nb[1] = new int[]{9};\nSystem.out.print(a[0][0] + \" \" + a[1][0]);",
+      "options": [
+        "1 2",
+        "8 9",
+        "1 9",
+        "8 2"
+      ],
+      "correct": 3,
+      "why": "clone 复制外层数组。第一个内层数组仍共享，替换 b 的第二行不会改变 a 的第二行。",
+      "points": 2
+    },
+    {
+      "id": "supp12",
+      "type": "choice",
+      "week": 5,
+      "title": "字符和数字转换",
+      "prompt": "What is printed?",
+      "code": "String s = \"B47\";\nint value = 0;\nfor (int i = 0; i < s.length(); i++) {\n    char c = s.charAt(i);\n    if (Character.isDigit(c)) value = 10 * value + (c - '0');\n}\nSystem.out.print(value);",
+      "options": [
+        "47",
+        "11",
+        "0",
+        "74"
+      ],
+      "correct": 0,
+      "why": "跳过字母 B。遇到数字字符时，用当前值乘 10 再加上数字值，依次得到 4 和 47。",
+      "points": 2
+    },
+    {
+      "id": "supp13",
+      "type": "choice",
+      "week": 6,
+      "title": "引用别名与空值",
+      "prompt": "What is printed?",
+      "code": "Object a = new Object();\nObject b = a;\na = null;\nSystem.out.print(b == null);",
+      "options": [
+        "true",
+        "null",
+        "false",
+        "NullPointerException"
+      ],
+      "correct": 2,
+      "why": "a 和 b 各自保存引用。给 a 重新赋值不会改变 b。",
+      "points": 2
+    },
+    {
+      "id": "supp14",
+      "type": "choice",
+      "week": 7,
+      "title": "构造器与继承",
+      "prompt": "Which new expression compiles?",
+      "code": "class A { A(int x) {} }\nclass B extends A { B() { super(3); } }",
+      "options": [
+        "new A()",
+        "new B()",
+        "new B(3)",
+        "new B(new A(1))"
+      ],
+      "correct": 1,
+      "why": "B 只声明了无参构造器。父类的构造器不会被继承。",
+      "points": 2
+    },
+    {
+      "id": "supp15",
+      "type": "choice",
+      "week": 8,
+      "title": "异常传播",
+      "prompt": "What happens when read() is called inside a try block with a matching catch?",
+      "code": "static int read() throws java.io.IOException {\n    throw new java.io.IOException(\"bad input\");\n}",
+      "options": [
+        "It returns 0.",
+        "It always terminates the JVM.",
+        "It fails because int is required.",
+        "Control transfers to the matching catch."
+      ],
+      "correct": 3,
+      "why": "throw 中断正常控制流。每条路径都抛出异常的方法无需执行 return。",
+      "points": 2
+    },
+    {
+      "id": "supp16",
+      "type": "choice",
+      "week": 9,
+      "title": "装箱与拆箱",
+      "prompt": "What happens?",
+      "code": "Map<String,Integer> m = new HashMap<>();\nint n = m.get(\"x\");\nSystem.out.print(n);",
+      "options": [
+        "It prints 0.",
+        "It prints null.",
+        "NullPointerException",
+        "Compilation fails."
+      ],
+      "correct": 2,
+      "why": "缺失的键对应 null。将 null 自动拆箱为 int 会抛出 NullPointerException。",
+      "points": 2
+    },
+    {
+      "id": "supp17",
+      "type": "choice",
+      "week": 10,
+      "title": "布局与绘图坐标",
+      "prompt": "In a pane with the default JavaFX coordinate system, how does a point move from (20, 40) to (65, 10)?",
+      "code": "",
+      "options": [
+        "Right 45 and up 30",
+        "Right 45 and down 30",
+        "Left 45 and up 30",
+        "Left 45 and down 30"
+      ],
+      "correct": 0,
+      "why": "默认原点在左上角，x 正方向向右，y 正方向向下。",
+      "points": 2
+    },
+    {
+      "id": "trace01",
+      "week": 1,
+      "type": "short",
+      "title": "灯带余量",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int stock = 42;\nint used = 16;\nstock = stock - used;\nused = 7;\nSystem.out.print(stock);",
+      "answers": [
+        [
+          "26"
+        ]
+      ],
+      "reasons": [
+        "给 stock 赋值时 used 还是 16，计算得到 26。后来修改 used 不会重新计算 stock。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace02",
+      "week": 1,
+      "type": "short",
+      "title": "货架编号",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "int row = 4;\nint slot = 2;\nSystem.out.print(\"R\" + row + slot);",
+      "answers": [
+        [
+          "R42"
+        ]
+      ],
+      "reasons": [
+        "从左向右先拼出 R4，再把数字 2 接到末尾。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace03",
+      "week": 1,
+      "type": "short",
+      "title": "双份材料",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int nails = 6;\nint screws = nails;\nnails = nails + 3;\nSystem.out.print(nails + screws);",
+      "answers": [
+        [
+          "15"
+        ]
+      ],
+      "reasons": [
+        "赋值时 screws 复制了 6。随后 nails 变为 9，两个变量相加得到 15。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace04",
+      "week": 1,
+      "type": "short",
+      "title": "合并输出",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "String prefix = \"go\";\nSystem.out.print(prefix);\nprefix = \"up\";\nSystem.out.println(\"-\" + prefix);",
+      "answers": [
+        [
+          "go-up"
+        ]
+      ],
+      "reasons": [
+        "第一次输出 go 后光标仍在原行，第二次输出连字符和新值 up，最后才换行。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace05",
+      "week": 2,
+      "type": "short",
+      "title": "装箱余数",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "int pieces = 58;\nint size = 8;\nSystem.out.print(pieces / size + \":\" + pieces % size);",
+      "answers": [
+        [
+          "7:2"
+        ]
+      ],
+      "reasons": [
+        "58 除以 8 的整数商为 7，余数为 2。冒号把两部分连接成字符串。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace06",
+      "week": 2,
+      "type": "short",
+      "title": "负数截断",
+      "prompt": "What does this code print? Include the decimal part.",
+      "code": "double offset = -3.8;\nSystem.out.print((int) offset - Math.floor(offset));",
+      "answers": [
+        [
+          "1.0"
+        ]
+      ],
+      "reasons": [
+        "强转向零截断后得到 -3，向下取整得到 -4.0，两者的差是 double 类型的 1.0。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace07",
+      "week": 2,
+      "type": "short",
+      "title": "读取商品批次",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "java.util.Scanner in = new java.util.Scanner(\"4 08 13\");\nint boxes = in.nextInt();\nString batch = in.next();\nSystem.out.print(batch + \"-\" + boxes);",
+      "answers": [
+        [
+          "08-4"
+        ]
+      ],
+      "reasons": [
+        "第一个输入项按整数读取，第二项按文本读取，所以批次的前导零会保留。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace08",
+      "week": 2,
+      "type": "short",
+      "title": "绕线所需轮数",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int wire = 25;\ndouble perTurn = 4.0;\nint turns = (int) Math.ceil(wire / perTurn);\nSystem.out.print(turns);",
+      "answers": [
+        [
+          "7"
+        ]
+      ],
+      "reasons": [
+        "25 / 4.0 得 6.25，需要向上取整到 7 轮，最后转为 int。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace09",
+      "week": 2,
+      "type": "short",
+      "title": "距离误差",
+      "prompt": "What does this code print? Use lowercase.",
+      "code": "double expected = 18.5;\ndouble measured = 16.25;\nboolean ok = Math.abs(measured - expected) <= 2.0;\nSystem.out.print(ok);",
+      "answers": [
+        [
+          "false"
+        ]
+      ],
+      "reasons": [
+        "测量误差的绝对值为 2.25，大于允许的最大值 2.0。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace10",
+      "week": 2,
+      "type": "short",
+      "title": "折算单价",
+      "prompt": "What does this code print? Include the decimal part.",
+      "code": "String amount = \"75\";\nint units = 4;\ndouble price = (double) Integer.parseInt(amount) / units;\nSystem.out.print(price);",
+      "answers": [
+        [
+          "18.75"
+        ]
+      ],
+      "reasons": [
+        "先把文本 75 解析成整数，再转为 double，除以 4 能保留小数部分。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace11",
+      "week": 3,
+      "type": "short",
+      "title": "装卸站分流",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "int mass = 15;\nString path = \"C\";\nif (mass >= 10) path = \"B\";\nelse if (mass >= 15) path = \"A\";\nSystem.out.print(path);",
+      "answers": [
+        [
+          "B"
+        ]
+      ],
+      "reasons": [
+        "第一个条件已经成立，整个 if-else if 只执行第一条分支。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace12",
+      "week": 3,
+      "type": "short",
+      "title": "双重折扣",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int cost = 60;\nif (cost >= 50) cost -= 8;\nif (cost > 50) cost -= 5;\nSystem.out.print(cost);",
+      "answers": [
+        [
+          "47"
+        ]
+      ],
+      "reasons": [
+        "两次判断相互独立。第一次减到 52，第二次仍大于 50，再减 5 得到 47。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace13",
+      "week": 3,
+      "type": "short",
+      "title": "灯光模式",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "int mode = 2;\nString signal = \"\";\nswitch (mode) {\n    case 1: signal += \"R\"; break;\n    case 2: signal += \"G\";\n    case 3: signal += \"B\"; break;\n    default: signal = \"X\";\n}\nSystem.out.print(signal);",
+      "answers": [
+        [
+          "GB"
+        ]
+      ],
+      "reasons": [
+        "从 case 2 开始输出标记 G，因缺少 break 继续执行 case 3 拼入 B，随后退出。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace14",
+      "week": 3,
+      "type": "short",
+      "title": "电池更换",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "int charge = 19;\nint trips = 0;\nwhile (charge >= 6) {\n    charge -= 6;\n    trips++;\n}\nSystem.out.print(trips + \":\" + charge);",
+      "answers": [
+        [
+          "3:1"
+        ]
+      ],
+      "reasons": [
+        "三次出行后剩余电量依次为 13、7、1。此时不够再出行一次。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace15",
+      "week": 3,
+      "type": "short",
+      "title": "首次校准",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int error = 0;\ndo {\n    error += 4;\n} while (error < 0);\nSystem.out.print(error);",
+      "answers": [
+        [
+          "4"
+        ]
+      ],
+      "reasons": [
+        "do-while 先执行一次循环体，误差从 0 变为 4，随后条件为假。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace16",
+      "week": 3,
+      "type": "short",
+      "title": "跳过维护位",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int sum = 0;\nfor (int pos = 1; pos <= 7; pos++) {\n    if (pos == 3) continue;\n    if (pos == 6) break;\n    sum += pos;\n}\nSystem.out.print(sum);",
+      "answers": [
+        [
+          "12"
+        ]
+      ],
+      "reasons": [
+        "位置 3 被跳过，到位置 6 就终止。实际相加的是 1、2、4、5。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace17",
+      "week": 3,
+      "type": "short",
+      "title": "短路检查",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int attempts = 0;\nboolean ready = true;\nif (ready || ++attempts > 1) {\n    attempts += 2;\n}\nSystem.out.print(attempts);",
+      "answers": [
+        [
+          "2"
+        ]
+      ],
+      "reasons": [
+        "逻辑或的左侧已经为真，右侧自增不会执行。进入分支后只增加 2。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace18",
+      "week": 4,
+      "type": "short",
+      "title": "库存修订",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int[] bins = {8, 1, 6};\nint[] view = bins;\nview[1] += bins[0];\nSystem.out.print(bins[1]);",
+      "answers": [
+        [
+          "9"
+        ]
+      ],
+      "reasons": [
+        "view 和 bins 指向同一数组。通过 view 把第二格从 1 改为 9，bins 也能读到这个值。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace19",
+      "week": 4,
+      "type": "short",
+      "title": "逐段海拔",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int[] rise = {2, -1, 4, -3};\nfor (int i = 1; i < rise.length; i++) {\n    rise[i] += rise[i - 1];\n}\nSystem.out.print(rise[2]);",
+      "answers": [
+        [
+          "5"
+        ]
+      ],
+      "reasons": [
+        "原地更新后下标 1 的值变成 1，下标 2 使用这个新值计算 4 + 1。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace20",
+      "week": 4,
+      "type": "short",
+      "title": "锯齿货架",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int[][] rack = {{2, 4}, {}, {5, 3, 8}};\nint slots = 0;\nfor (int[] shelf : rack) {\n    slots += shelf.length;\n}\nSystem.out.print(slots);",
+      "answers": [
+        [
+          "5"
+        ]
+      ],
+      "reasons": [
+        "三行数组长度分别为 2、0、3，空行也可以正常读取 length。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace21",
+      "week": 4,
+      "type": "short",
+      "title": "首个停靠点",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int[] stops = {3, 11, 4, 13};\nint index = -1;\nfor (int i = 0; i < stops.length; i++) {\n    if (stops[i] >= 10) {\n        index = i;\n        break;\n    }\n}\nSystem.out.print(index);",
+      "answers": [
+        [
+          "1"
+        ]
+      ],
+      "reasons": [
+        "第一次达到 10 的元素是 11，位于下标 1，break 让搜索在此停止。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace22",
+      "week": 4,
+      "type": "short",
+      "title": "临时读数",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int[] samples = {3, 7, 1};\nfor (int x : samples) {\n    x *= 2;\n}\nSystem.out.print(samples[1]);",
+      "answers": [
+        [
+          "7"
+        ]
+      ],
+      "reasons": [
+        "增强 for 中的 x 是元素值的副本，给 x 重新赋值不会写回 int 数组。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace23",
+      "week": 4,
+      "type": "short",
+      "title": "递送标签",
+      "prompt": "What does run() print? Enter the exact output without quotes.",
+      "code": "static void stamp(int[] labels, int code) {\n    labels[0] = code;\n    code++;\n}\nstatic void run() {\n    int[] tags = new int[2];\n    int number = 12;\n    stamp(tags, number);\n    System.out.print(tags[0] + \"/\" + number);\n}",
+      "answers": [
+        [
+          "12/12"
+        ]
+      ],
+      "reasons": [
+        "方法通过传入的数组引用修改了第一格，而 code 自增只改变局部参数，外面的 number 仍为 12。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace24",
+      "week": 4,
+      "type": "short",
+      "title": "环形站台",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int[] platform = {10, 20, 30, 40, 50};\nint start = 3;\nint steps = 9;\nSystem.out.print(platform[(start + steps) % platform.length]);",
+      "answers": [
+        [
+          "30"
+        ]
+      ],
+      "reasons": [
+        "从下标 3 前进 9 步得到 12，除以数组长度 5 取余得到下标 2，取出的值是 30。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace25",
+      "week": 4,
+      "type": "short",
+      "title": "对角校验",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "int[][] grid = {{3, 8, 2}, {6, 5, 1}, {9, 4, 7}};\nint total = 0;\nfor (int r = 0; r < grid.length; r++) {\n    total += grid[r][grid.length - 1 - r];\n}\nSystem.out.print(total);",
+      "answers": [
+        [
+          "16"
+        ]
+      ],
+      "reasons": [
+        "行下标递增时列下标递减，依次取到右上至左下的 2、5、9，总和为 16。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace26",
+      "week": 5,
+      "type": "short",
+      "title": "路径末段",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "String path = \"data/raw/lime\";\nint slash = path.lastIndexOf('/');\nSystem.out.print(path.substring(slash + 1));",
+      "answers": [
+        [
+          "lime"
+        ]
+      ],
+      "reasons": [
+        "最后一个斜杠之后的首字符是 l，单参数 substring 从该位置一直截到末尾。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace27",
+      "week": 5,
+      "type": "short",
+      "title": "替换日志标记",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "String flag = \"old\";\nflag.replace('o', 'g');\nSystem.out.print(flag);",
+      "answers": [
+        [
+          "old"
+        ]
+      ],
+      "reasons": [
+        "String 对象不可变，replace 返回新字符串。没有保存返回值，flag 仍指向原内容。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace28",
+      "week": 5,
+      "type": "short",
+      "title": "货单切片",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "String order = \"TX-8721-A\";\nint start = order.indexOf('-') + 1;\nSystem.out.print(order.substring(start, start + 3));",
+      "answers": [
+        [
+          "872"
+        ]
+      ],
+      "reasons": [
+        "起始下标是 3，结束下标是 6 且不包含 6，所以只取出三位数字 872。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace29",
+      "week": 5,
+      "type": "short",
+      "title": "重叠匹配",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "String sample = \"bananas\";\nint first = sample.indexOf(\"ana\");\nSystem.out.print(sample.indexOf(\"ana\", first + 1));",
+      "answers": [
+        [
+          "3"
+        ]
+      ],
+      "reasons": [
+        "第一次匹配在下标 1。从下标 2 开始继续找，下一段 ana 在下标 3，允许两段重叠。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace30",
+      "week": 5,
+      "type": "short",
+      "title": "混合键值",
+      "prompt": "What does this code print? Use lowercase.",
+      "code": "String key = \"  MiNt \";\nString cleaned = key.trim();\nSystem.out.print(cleaned.equalsIgnoreCase(\"mint\"));",
+      "answers": [
+        [
+          "true"
+        ]
+      ],
+      "reasons": [
+        "trim 去掉两端空格，equalsIgnoreCase 逐字符比较时忽略大小写，MiNt 与 mint 相等。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace31",
+      "week": 5,
+      "type": "short",
+      "title": "拼接方法",
+      "prompt": "What does run() print? Enter one integer.",
+      "code": "static String wrap(String value) {\n    return \"<\" + value + \">\";\n}\nstatic void run() {\n    System.out.print(wrap(wrap(\"id\")).length());\n}",
+      "answers": [
+        [
+          "6"
+        ]
+      ],
+      "reasons": [
+        "第一次包装得到 <id>，第二次得到 <<id>>，两个字母加四个尖括号共 6 个字符。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace32",
+      "week": 5,
+      "type": "short",
+      "title": "尾部标点",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "String note = \"Ready?\";\nchar tail = note.charAt(note.length() - 1);\nSystem.out.print(tail == '?' ? \"ask\" : \"tell\");",
+      "answers": [
+        [
+          "ask"
+        ]
+      ],
+      "reasons": [
+        "最后一个字符的下标是长度减一，取到的 char 是问号，因此选择 ask。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace33",
+      "week": 5,
+      "type": "short",
+      "title": "重载分派",
+      "prompt": "What does run() print? Enter the exact output without quotes.",
+      "code": "static String kind(char value) { return \"C\"; }\nstatic String kind(String value) { return \"S\"; }\nstatic void run() {\n    String text = \"ink\";\n    System.out.print(kind(text.charAt(1)) + kind(text.substring(1, 2)));\n}",
+      "answers": [
+        [
+          "CS"
+        ]
+      ],
+      "reasons": [
+        "charAt 返回 char，选中第一个重载。substring 即使只截取一个字符也返回 String，选中第二个重载。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace34",
+      "week": 5,
+      "type": "short",
+      "title": "局部参数",
+      "prompt": "What does run() print? Enter the exact output without quotes.",
+      "code": "static String suffix(String text) {\n    text += \".bak\";\n    return text;\n}\nstatic void run() {\n    String file = \"map\";\n    String copy = suffix(file);\n    System.out.print(file + \"/\" + copy);\n}",
+      "answers": [
+        [
+          "map/map.bak"
+        ]
+      ],
+      "reasons": [
+        "方法重新赋值给局部参数 text，外面的 file 仍是 map。返回的新字符串由 copy 保存。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace35",
+      "week": 6,
+      "type": "short",
+      "title": "背包容量",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "class Pack {\n    private int capacity;\n    Pack(int pockets) { capacity = pockets * 3; }\n    int space() { return capacity; }\n}\nPack pack = new Pack(5);\nSystem.out.print(pack.space());",
+      "answers": [
+        [
+          "15"
+        ]
+      ],
+      "reasons": [
+        "构造器收到 5 个口袋，每个口袋提供 3 个位置，所以字段 capacity 初始化为 15。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace36",
+      "week": 6,
+      "type": "short",
+      "title": "默认纸张",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "class Paper {\n    private int sheets;\n    Paper() { this(12); }\n    Paper(int n) { sheets = n + 2; }\n    int size() { return sheets; }\n}\nSystem.out.print(new Paper().size());",
+      "answers": [
+        [
+          "14"
+        ]
+      ],
+      "reasons": [
+        "无参构造器把 12 传给单参构造器，再多放 2 张纸，最终为 14 张。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace37",
+      "week": 6,
+      "type": "short",
+      "title": "被遮蔽的字段",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "class Drawer {\n    private int depth = 8;\n    Drawer(int depth) { depth = depth + 1; }\n    int getDepth() { return depth; }\n}\nSystem.out.print(new Drawer(3).getDepth());",
+      "answers": [
+        [
+          "8"
+        ]
+      ],
+      "reasons": [
+        "构造器内的 depth 指参数，两边都使用局部变量。字段没有经过 this.depth 赋值，仍为 8。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace38",
+      "week": 6,
+      "type": "short",
+      "title": "共用画布",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "class Canvas {\n    int strokes;\n    void draw() { strokes += 3; }\n}\nCanvas a = new Canvas();\nCanvas b = a;\na.draw();\nb.draw();\nSystem.out.print(a.strokes);",
+      "answers": [
+        [
+          "6"
+        ]
+      ],
+      "reasons": [
+        "两个变量引用同一块画布，实例字段初始为 0，两次 draw 依次加 3。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace39",
+      "week": 6,
+      "type": "short",
+      "title": "独立水箱",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "class Tank {\n    private int level = 4;\n    void fill(int amount) { level += amount; }\n    int read() { return level; }\n}\nTank left = new Tank();\nTank right = new Tank();\nleft.fill(5);\nSystem.out.print(left.read() - right.read());",
+      "answers": [
+        [
+          "5"
+        ]
+      ],
+      "reasons": [
+        "两次 new 创建的对象各自有独立水位。左边升至 9，右边仍为 4，相差 5。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace40",
+      "week": 6,
+      "type": "short",
+      "title": "音量校验",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "class Radio {\n    private int volume = 2;\n    void setVolume(int v) {\n        if (v >= 0 && v <= 10) volume = v;\n    }\n    int read() { return volume; }\n}\nRadio r = new Radio();\nr.setVolume(10);\nr.setVolume(11);\nSystem.out.print(r.read());",
+      "answers": [
+        [
+          "10"
+        ]
+      ],
+      "reasons": [
+        "第一次赋值刚好达到上限 10，第二次的 11 超出允许范围，没有写入字段。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace41",
+      "week": 6,
+      "type": "short",
+      "title": "包裹显示",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "class Parcel {\n    private String zone;\n    Parcel(String zone) { this.zone = zone; }\n    public String toString() { return \"via-\" + zone; }\n}\nParcel parcel = new Parcel(\"NW\");\nSystem.out.print(\"route=\" + parcel);",
+      "answers": [
+        [
+          "route=via-NW"
+        ]
+      ],
+      "reasons": [
+        "拼接对象时会使用它的 toString 返回值。这里先得到 via-NW，再接到 route= 后面。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace42",
+      "week": 6,
+      "type": "short",
+      "title": "工具借用",
+      "prompt": "What does this code print? Use lowercase.",
+      "code": "class Kit {\n    private int tools = 3;\n    boolean lend(int n) {\n        if (n > tools) return false;\n        tools -= n;\n        return true;\n    }\n}\nKit k = new Kit();\nk.lend(2);\nSystem.out.print(k.lend(2));",
+      "answers": [
+        [
+          "false"
+        ]
+      ],
+      "reasons": [
+        "第一次借出 2 件后只剩 1 件。第二次请求超过余量，方法直接返回 false。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace43",
+      "week": 7,
+      "type": "short",
+      "title": "装配顺序",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "class Frame {\n    Frame() { System.out.print(\"F\"); }\n}\nclass Bike extends Frame {\n    Bike() { System.out.print(\"B\"); }\n}\nnew Bike();",
+      "answers": [
+        [
+          "FB"
+        ]
+      ],
+      "reasons": [
+        "Bike 的构造器隐式调用父类无参构造器，先输出 F，再执行自己的输出语句。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace44",
+      "week": 7,
+      "type": "short",
+      "title": "附加重量",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "class Case {\n    protected int grams;\n    Case(int grams) { this.grams = grams; }\n}\nclass PaddedCase extends Case {\n    PaddedCase(int load) { super(load + 12); }\n    int weight() { return grams; }\n}\nSystem.out.print(new PaddedCase(40).weight());",
+      "answers": [
+        [
+          "52"
+        ]
+      ],
+      "reasons": [
+        "子类先把 12 克衬垫加到 40 克负载上，再把 52 传给父类构造器保存。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace45",
+      "week": 7,
+      "type": "short",
+      "title": "输出频道",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "class Channel {\n    String mode() { return \"mono\"; }\n}\nclass Stereo extends Channel {\n    @Override String mode() { return \"dual\"; }\n}\nChannel c = new Stereo();\nSystem.out.print(c.mode());",
+      "answers": [
+        [
+          "dual"
+        ]
+      ],
+      "reasons": [
+        "变量声明为 Channel，实际对象是 Stereo。调用重写的实例方法时执行 Stereo.mode。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace46",
+      "week": 7,
+      "type": "short",
+      "title": "加急工序",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "class Job {\n    int units() { return 7; }\n}\nclass Rush extends Job {\n    @Override int units() { return 2 * super.units() + 1; }\n}\nSystem.out.print(new Rush().units());",
+      "answers": [
+        [
+          "15"
+        ]
+      ],
+      "reasons": [
+        "super.units() 取得父类返回的 7，子类先乘二再加一，结果为 15。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace47",
+      "week": 7,
+      "type": "short",
+      "title": "同名字段",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "class BasePanel {\n    int width = 6;\n}\nclass WidePanel extends BasePanel {\n    int width = 9;\n}\nBasePanel panel = new WidePanel();\nSystem.out.print(panel.width);",
+      "answers": [
+        [
+          "6"
+        ]
+      ],
+      "reasons": [
+        "字段访问按引用的声明类型解析。panel 声明为 BasePanel，所以读取父类的 width。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace48",
+      "week": 7,
+      "type": "short",
+      "title": "路由前缀",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "class Route {\n    String key() { return \"base\"; }\n    String full() { return \"/\" + key(); }\n}\nclass ApiRoute extends Route {\n    @Override String key() { return \"api\"; }\n}\nSystem.out.print(new ApiRoute().full());",
+      "answers": [
+        [
+          "/api"
+        ]
+      ],
+      "reasons": [
+        "继承来的 full 在当前对象上调用 key，实际执行子类的 key，再把斜杠拼在前面。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace49",
+      "week": 7,
+      "type": "short",
+      "title": "多级继承",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "class Seed {\n    int size() { return 2; }\n}\nclass Sprout extends Seed {\n    @Override int size() { return super.size() + 3; }\n}\nclass Tree extends Sprout {\n    @Override int size() { return super.size() * 4; }\n}\nSeed plant = new Tree();\nSystem.out.print(plant.size());",
+      "answers": [
+        [
+          "20"
+        ]
+      ],
+      "reasons": [
+        "Tree 先取得 Sprout 的结果 2 + 3 = 5，再乘 4 得到 20。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace50",
+      "week": 7,
+      "type": "short",
+      "title": "新增方法签名",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "class Printer {\n    String ink(int n) { return \"I\"; }\n}\nclass ColorPrinter extends Printer {\n    String ink(double n) { return \"D\"; }\n}\nColorPrinter p = new ColorPrinter();\nSystem.out.print(p.ink(2) + p.ink(2.0));",
+      "answers": [
+        [
+          "ID"
+        ]
+      ],
+      "reasons": [
+        "两个方法的形参类型不同，形成重载。整数 2 匹配继承来的 int 版本，2.0 匹配 double 版本。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace51",
+      "week": 7,
+      "type": "short",
+      "title": "继承的共享状态",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "class Rack {\n    protected int items = 10;\n    void take() { items--; }\n}\nclass DoubleRack extends Rack {\n    @Override void take() {\n        super.take();\n        super.take();\n    }\n    int left() { return items; }\n}\nDoubleRack shelf = new DoubleRack();\nshelf.take();\nSystem.out.print(shelf.left());",
+      "answers": [
+        [
+          "8"
+        ]
+      ],
+      "reasons": [
+        "两次 super.take() 修改当前对象的同一个继承字段，每次减 1，最后剩下 8 件。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace52",
+      "week": 8,
+      "type": "short",
+      "title": "文本解析失败",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "interface Decoder { int read(String text); }\nclass Decimal implements Decoder {\n    public int read(String text) { return Integer.parseInt(text); }\n}\nDecoder decoder = new Decimal();\ntry {\n    System.out.print(decoder.read(\"3x\"));\n} catch (NumberFormatException ex) {\n    System.out.print(\"bad\");\n} finally {\n    System.out.print(\"!\");\n}",
+      "answers": [
+        [
+          "bad!"
+        ]
+      ],
+      "reasons": [
+        "接口引用调用 Decimal.read 时，3x 无法解析为十进制整数。异常在打印数值前出现，catch 输出 bad，finally 再输出感叹号。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace53",
+      "week": 9,
+      "type": "short",
+      "title": "待办队列",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "java.util.List<String> tasks = new java.util.ArrayList<>();\ntasks.add(\"mix\");\ntasks.add(\"seal\");\ntasks.add(1, \"dry\");\nString old = tasks.set(0, \"sort\");\nSystem.out.print(old + \"-\" + tasks.get(1));",
+      "answers": [
+        [
+          "mix-dry"
+        ]
+      ],
+      "reasons": [
+        "在位置 1 插入 dry 后，seal 移到位置 2。set 替换第一项并返回旧值 mix，第二项仍是 dry。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace54",
+      "week": 9,
+      "type": "short",
+      "title": "按值删除",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "java.util.List<Integer> values = new java.util.ArrayList<>();\nvalues.add(7);\nvalues.add(2);\nvalues.add(9);\nvalues.remove(Integer.valueOf(2));\nSystem.out.print(values.get(1));",
+      "answers": [
+        [
+          "9"
+        ]
+      ],
+      "reasons": [
+        "传入 Integer 对象选择按值删除的重载。删除元素 2 后，9 移到下标 1。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace55",
+      "week": 9,
+      "type": "short",
+      "title": "独立色样",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "java.util.Set<String> swatches = new java.util.HashSet<>();\nswatches.add(\"red\");\nswatches.add(\"Red\");\nboolean fresh = swatches.add(\"red\");\nSystem.out.print(swatches.size() + \"/\" + fresh);",
+      "answers": [
+        [
+          "2/false"
+        ]
+      ],
+      "reasons": [
+        "大小写不同的两个字符串分别保留。再次添加 red 没有改变集合，add 返回 false。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace56",
+      "week": 9,
+      "type": "short",
+      "title": "替换柜号",
+      "prompt": "What does this code print? Enter one integer.",
+      "code": "java.util.Map<String, Integer> lockers = new java.util.HashMap<>();\nlockers.put(\"east\", 6);\nint old = lockers.put(\"east\", 8);\nSystem.out.print(old + lockers.getOrDefault(\"west\", 3));",
+      "answers": [
+        [
+          "9"
+        ]
+      ],
+      "reasons": [
+        "第二次 put 返回 east 原来的值 6。找不到 west 时使用默认值 3，相加得到 9。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace57",
+      "week": 9,
+      "type": "short",
+      "title": "读取记录尾部",
+      "prompt": "What does this code print? Enter the exact output without quotes.",
+      "code": "java.util.Scanner reader = new java.util.Scanner(\"12\\npear\\n\");\nint id = reader.nextInt();\nString rest = reader.nextLine();\nString fruit = reader.nextLine();\nSystem.out.print(rest.length() + \":\" + fruit);",
+      "answers": [
+        [
+          "0:pear"
+        ]
+      ],
+      "reasons": [
+        "nextInt 读取 12 后停在行尾。第一次 nextLine 取得空串，第二次才读到 pear。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace58",
+      "week": 9,
+      "type": "short",
+      "title": "跳过文件注释",
+      "prompt": "A BufferedReader named reader reads four lines: \"sun\", \"#note\", \"\", \"go\". Assume I/O succeeds. What integer is printed?",
+      "code": "String line;\nint n = 0;\nwhile ((line = reader.readLine()) != null) {\n    if (line.startsWith(\"#\")) continue;\n    n += line.length();\n}\nSystem.out.print(n);",
+      "answers": [
+        [
+          "5"
+        ]
+      ],
+      "reasons": [
+        "以 # 开头的注释行被跳过。sun 有 3 个字符，空行贡献 0，go 有 2 个字符。readLine 不包含换行符。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace59",
+      "week": 11,
+      "type": "short",
+      "title": "折半深度",
+      "prompt": "What does run() print? Enter one integer.",
+      "code": "static int depth(int n) {\n    if (n <= 1) return 0;\n    return 1 + depth(n / 2);\n}\nstatic void run() {\n    System.out.print(depth(19));\n}",
+      "answers": [
+        [
+          "4"
+        ]
+      ],
+      "reasons": [
+        "实参依次为 19、9、4、2、1。到达 1 时返回 0，前面的四层各加 1。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace60",
+      "week": 11,
+      "type": "short",
+      "title": "递归展开次序",
+      "prompt": "What does run() print? Enter one integer.",
+      "code": "static void echo(int n) {\n    if (n == 0) return;\n    System.out.print(n);\n    echo(n - 1);\n    System.out.print(n);\n}\nstatic void run() {\n    echo(3);\n}",
+      "answers": [
+        [
+          "321123"
+        ]
+      ],
+      "reasons": [
+        "进入递归时依次输出 3、2、1，最深层直接返回。逐层退出时按 1、2、3 的顺序再次输出。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace61",
+      "week": 11,
+      "type": "short",
+      "title": "递归求数位和",
+      "prompt": "What does run() print? Enter one integer.",
+      "code": "static int digits(int n) {\n    if (n < 10) return n;\n    return n % 10 + digits(n / 10);\n}\nstatic void run() {\n    System.out.print(digits(5072));\n}",
+      "answers": [
+        [
+          "14"
+        ]
+      ],
+      "reasons": [
+        "末位依次贡献 2、7、0，最后只剩 5，四项相加得到 14。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace62",
+      "week": 11,
+      "type": "short",
+      "title": "隔位读取",
+      "prompt": "What does run() print? Enter the exact output without quotes.",
+      "code": "static String pick(String s) {\n    if (s.length() < 2) return s;\n    return s.charAt(0) + pick(s.substring(2));\n}\nstatic void run() {\n    System.out.print(pick(\"orchids\"));\n}",
+      "answers": [
+        [
+          "ocis"
+        ]
+      ],
+      "reasons": [
+        "每轮保留首字符再跳过两位，依次处理 orchids、chids、ids、s，拼出 ocis。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace63",
+      "week": 11,
+      "type": "short",
+      "title": "交替合并",
+      "prompt": "What does run() print? Enter one integer.",
+      "code": "static int blend(int[] a, int i) {\n    if (i == a.length) return 0;\n    return a[i] - blend(a, i + 1);\n}\nstatic void run() {\n    System.out.print(blend(new int[]{8, 5, 3, 1}, 0));\n}",
+      "answers": [
+        [
+          "5"
+        ]
+      ],
+      "reasons": [
+        "从最深层往回算，1 - 0 = 1，3 - 1 = 2，5 - 2 = 3，最后 8 - 3 = 5。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "trace64",
+      "week": 11,
+      "type": "short",
+      "title": "双分支计数",
+      "prompt": "What does run() print? Enter one integer.",
+      "code": "static int leaves(int n) {\n    if (n < 2) return 1;\n    return leaves(n - 1) + leaves(n - 2);\n}\nstatic void run() {\n    System.out.print(leaves(5));\n}",
+      "answers": [
+        [
+          "8"
+        ]
+      ],
+      "reasons": [
+        "输入 0 和 1 时各返回 1。后面每项是前两项之和，从 2 到 5 依次得到 2、3、5、8。"
+      ],
+      "points": 2
+    },
+    {
+      "id": "scanBalance",
+      "title": "交替校验码",
+      "week": 11,
+      "prompt": "A scanner reads a non-null string of 0 to 100 decimal digits (0–9). Add the digits at even indices and subtract the digits at odd indices, starting at index 0. Return the signed result, or 0 for an empty scan. Use recursion without loops or streams.",
+      "signature": "public static int scanBalance(String digits)",
+      "recursive": true,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static int scanBalance(String digits) {\n    if (digits.isEmpty()) {\n        return 0;\n    }\n    int first = digits.charAt(0) - '0';\n    return first - scanBalance(digits.substring(1));\n}",
+      "tests": [
+        {
+          "call": "scanBalance(\"\")",
+          "expected": "0"
+        },
+        {
+          "call": "scanBalance(\"6\")",
+          "expected": "6"
+        },
+        {
+          "call": "scanBalance(\"00\")",
+          "expected": "0"
+        },
+        {
+          "call": "scanBalance(\"09\")",
+          "expected": "-9"
+        },
+        {
+          "call": "scanBalance(\"567\")",
+          "expected": "6"
+        },
+        {
+          "call": "scanBalance(\"4081\")",
+          "expected": "11"
+        },
+        {
+          "call": "scanBalance(\"14939\")",
+          "expected": "12"
+        },
+        {
+          "call": "scanBalance(\"000003\")",
+          "expected": "-3"
+        },
+        {
+          "call": "scanBalance(\"9876543210\")",
+          "expected": "5"
+        }
+      ],
+      "topic": "字符串递归"
+    },
+    {
+      "id": "foldsFlat",
+      "title": "纸带对折",
+      "week": 11,
+      "prompt": "A non-null paper strip of at most 100 cells contains only L and R. When folded in half, every mirrored pair must have opposite letters. An unpaired middle cell makes the fold invalid. The empty strip is valid. Return whether the fold is valid. Use recursion without loops, streams or regular expressions.",
+      "signature": "public static boolean foldsFlat(String strip)",
+      "recursive": true,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static boolean foldsFlat(String strip) {\n    if (strip.isEmpty()) {\n        return true;\n    }\n    int last = strip.length() - 1;\n    if (strip.charAt(0) == strip.charAt(last)) {\n        return false;\n    }\n    return foldsFlat(strip.substring(1, last));\n}",
+      "tests": [
+        {
+          "call": "foldsFlat(\"\")",
+          "expected": "true"
+        },
+        {
+          "call": "foldsFlat(\"R\")",
+          "expected": "false"
+        },
+        {
+          "call": "foldsFlat(\"RL\")",
+          "expected": "true"
+        },
+        {
+          "call": "foldsFlat(\"LL\")",
+          "expected": "false"
+        },
+        {
+          "call": "foldsFlat(\"LRR\")",
+          "expected": "false"
+        },
+        {
+          "call": "foldsFlat(\"LLRR\")",
+          "expected": "true"
+        },
+        {
+          "call": "foldsFlat(\"LRRL\")",
+          "expected": "false"
+        },
+        {
+          "call": "foldsFlat(\"LRLR\")",
+          "expected": "true"
+        },
+        {
+          "call": "foldsFlat(\"RLLLRR\")",
+          "expected": "false"
+        }
+      ],
+      "topic": "字符串递归"
+    },
+    {
+      "id": "countLeaps",
+      "title": "音阶跳跃",
+      "week": 11,
+      "prompt": "A non-null melody of at most 100 notes uses the letters A through G. Each step between consecutive letters of the alphabet has size 1. Count neighboring note pairs at least three steps apart in either direction, without wrapping from G to A. Pairs may share a note. Use recursion without loops, streams or regular expressions.",
+      "signature": "public static int countLeaps(String notes)",
+      "recursive": true,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static int countLeaps(String notes) {\n    if (notes.length() < 2) {\n        return 0;\n    }\n    int distance = Math.abs(notes.charAt(1) - notes.charAt(0));\n    return (distance >= 3 ? 1 : 0) + countLeaps(notes.substring(1));\n}",
+      "tests": [
+        {
+          "call": "countLeaps(\"\")",
+          "expected": "0"
+        },
+        {
+          "call": "countLeaps(\"A\")",
+          "expected": "0"
+        },
+        {
+          "call": "countLeaps(\"AG\")",
+          "expected": "1"
+        },
+        {
+          "call": "countLeaps(\"DA\")",
+          "expected": "1"
+        },
+        {
+          "call": "countLeaps(\"AC\")",
+          "expected": "0"
+        },
+        {
+          "call": "countLeaps(\"ABCDEF\")",
+          "expected": "0"
+        },
+        {
+          "call": "countLeaps(\"GADG\")",
+          "expected": "3"
+        },
+        {
+          "call": "countLeaps(\"FFDDAA\")",
+          "expected": "1"
+        },
+        {
+          "call": "countLeaps(\"AFDBGE\")",
+          "expected": "2"
+        }
+      ],
+      "topic": "字符串递归"
+    },
+    {
+      "id": "expandMarks",
+      "title": "解开重复标记",
+      "week": 11,
+      "prompt": "A non-null message of at most 100 characters contains English letters and #. Each # followed by a letter consumes both symbols and emits that letter twice. Every other character is copied once, including a # before another # or at the end. Read from left to right. Return the decoded string using recursion without loops, streams or regular expressions.",
+      "signature": "public static String expandMarks(String text)",
+      "recursive": true,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static String expandMarks(String text) {\n    if (text.isEmpty()) {\n        return \"\";\n    }\n    if (text.charAt(0) == '#' && text.length() >= 2 && text.charAt(1) != '#') {\n        String letter = text.substring(1, 2);\n        return letter + letter + expandMarks(text.substring(2));\n    }\n    return text.charAt(0) + expandMarks(text.substring(1));\n}",
+      "tests": [
+        {
+          "call": "expandMarks(\"\")",
+          "expected": ""
+        },
+        {
+          "call": "expandMarks(\"k\")",
+          "expected": "k"
+        },
+        {
+          "call": "expandMarks(\"#\")",
+          "expected": "#"
+        },
+        {
+          "call": "expandMarks(\"##\")",
+          "expected": "##"
+        },
+        {
+          "call": "expandMarks(\"#a\")",
+          "expected": "aa"
+        },
+        {
+          "call": "expandMarks(\"B#Xk\")",
+          "expected": "BXXk"
+        },
+        {
+          "call": "expandMarks(\"#A#b#\")",
+          "expected": "AAbb#"
+        },
+        {
+          "call": "expandMarks(\"##q\")",
+          "expected": "#qq"
+        },
+        {
+          "call": "expandMarks(\"ab###Tt\")",
+          "expected": "ab##TTt"
+        }
+      ],
+      "topic": "字符串递归"
+    },
+    {
+      "id": "bestTwoHours",
+      "title": "最佳相邻时段",
+      "week": 4,
+      "prompt": "An array records the net energy produced in each hour, including negative values. Return the zero-based starting index of the pair of consecutive hours with the largest total. Break ties in favor of the earliest pair. Return -1 if there are fewer than two readings. The array is non-null and each pair sum fits in int.",
+      "signature": "public static int bestTwoHours(int[] energy)",
+      "recursive": false,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static int bestTwoHours(int[] energy) {\n    if (energy.length < 2) {\n        return -1;\n    }\n    int bestIndex = 0;\n    int bestSum = energy[0] + energy[1];\n    for (int i = 1; i + 1 < energy.length; i++) {\n        int sum = energy[i] + energy[i + 1];\n        if (sum > bestSum) {\n            bestSum = sum;\n            bestIndex = i;\n        }\n    }\n    return bestIndex;\n}",
+      "tests": [
+        {
+          "call": "bestTwoHours(new int[]{})",
+          "expected": "-1"
+        },
+        {
+          "call": "bestTwoHours(new int[]{5})",
+          "expected": "-1"
+        },
+        {
+          "call": "bestTwoHours(new int[]{0, -1})",
+          "expected": "0"
+        },
+        {
+          "call": "bestTwoHours(new int[]{-12, -5, -7, -8})",
+          "expected": "1"
+        },
+        {
+          "call": "bestTwoHours(new int[]{7, 1, 1, 7})",
+          "expected": "0"
+        },
+        {
+          "call": "bestTwoHours(new int[]{8, -7, 5, 4})",
+          "expected": "2"
+        },
+        {
+          "call": "bestTwoHours(new int[]{5, 8, 9, -2})",
+          "expected": "1"
+        },
+        {
+          "call": "bestTwoHours(new int[]{4, 4, 4, 4})",
+          "expected": "0"
+        },
+        {
+          "call": "bestTwoHours(new int[]{-8, 0, -3, -5, 1})",
+          "expected": "1"
+        }
+      ],
+      "topic": "数组与循环"
+    },
+    {
+      "id": "splitLabel",
+      "title": "机读标签分段",
+      "week": 5,
+      "prompt": "A non-null label contains only ASCII letters and digits. Insert a slash between adjacent characters whenever one is a letter and the other is a digit. Keep every character in its original case and order. Return the result using String operations. Do not use StringBuilder, StringBuffer, append or regular expressions.",
+      "signature": "public static String splitLabel(String label)",
+      "recursive": false,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static String splitLabel(String label) {\n    String result = \"\";\n    for (int i = 0; i < label.length(); i++) {\n        char current = label.charAt(i);\n        if (i > 0 && Character.isDigit(current) != Character.isDigit(label.charAt(i - 1))) {\n            result += \"/\";\n        }\n        result += current;\n    }\n    return result;\n}",
+      "tests": [
+        {
+          "call": "splitLabel(\"\")",
+          "expected": ""
+        },
+        {
+          "call": "splitLabel(\"8\")",
+          "expected": "8"
+        },
+        {
+          "call": "splitLabel(\"X\")",
+          "expected": "X"
+        },
+        {
+          "call": "splitLabel(\"0a\")",
+          "expected": "0/a"
+        },
+        {
+          "call": "splitLabel(\"a07B\")",
+          "expected": "a/07/B"
+        },
+        {
+          "call": "splitLabel(\"aaBBcc\")",
+          "expected": "aaBBcc"
+        },
+        {
+          "call": "splitLabel(\"1942\")",
+          "expected": "1942"
+        },
+        {
+          "call": "splitLabel(\"a2B3C\")",
+          "expected": "a/2/B/3/C"
+        },
+        {
+          "call": "splitLabel(\"99pP1F4\")",
+          "expected": "99/pP/1/F/4"
+        }
+      ],
+      "topic": "字符串与下标"
+    },
+    {
+      "id": "totalClimb",
+      "title": "累加爬升高度",
+      "week": 11,
+      "prompt": "A non-null trail lists 0 to 100 elevations, possibly below sea level. Return the total uphill distance: add each positive rise between consecutive readings. Level or downhill steps contribute zero. A trail with fewer than two readings contributes zero. All calculations fit in int. Write a separate recursive helper that advances one index per call. Do not use loops or streams.",
+      "signature": "public static int totalClimb(int[] trail)",
+      "recursive": true,
+      "helper": true,
+      "points": 15,
+      "type": "java",
+      "solution": "public static int totalClimb(int[] trail) {\n    return climbFrom(trail, 1);\n}\n\nprivate static int climbFrom(int[] trail, int i) {\n    if (i >= trail.length) {\n        return 0;\n    }\n    int rise = Math.max(0, trail[i] - trail[i - 1]);\n    return rise + climbFrom(trail, i + 1);\n}",
+      "tests": [
+        {
+          "call": "totalClimb(new int[]{})",
+          "expected": "0"
+        },
+        {
+          "call": "totalClimb(new int[]{7})",
+          "expected": "0"
+        },
+        {
+          "call": "totalClimb(new int[]{10, -2})",
+          "expected": "0"
+        },
+        {
+          "call": "totalClimb(new int[]{5, 5, 5})",
+          "expected": "0"
+        },
+        {
+          "call": "totalClimb(new int[]{-10, -9, -2})",
+          "expected": "8"
+        },
+        {
+          "call": "totalClimb(new int[]{-5, 6, 0, 6})",
+          "expected": "17"
+        },
+        {
+          "call": "totalClimb(new int[]{0, 8, 3, 3, 12, 2})",
+          "expected": "17"
+        },
+        {
+          "call": "totalClimb(new int[]{2, 3, 4, 5, 6})",
+          "expected": "4"
+        },
+        {
+          "call": "totalClimb(new int[]{2, 3, 1, 5, 0, 1})",
+          "expected": "6"
+        }
+      ],
+      "topic": "数组递归"
+    },
+    {
+      "id": "firstWarmRun",
+      "title": "连续达标天数",
+      "week": 4,
+      "prompt": "A forecast lists one temperature per day. Return the zero-based start of the first run of at least k consecutive days at or above target. Return -1 if no such run exists. The array is non-null, temperatures may be negative, and k is positive.",
+      "signature": "public static int firstWarmRun(int[] temperatures, int target, int k)",
+      "recursive": false,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static int firstWarmRun(int[] temperatures, int target, int k) {\n    int length = 0;\n    for (int day = 0; day < temperatures.length; day++) {\n        if (temperatures[day] >= target) {\n            length++;\n            if (length == k) {\n                return day - k + 1;\n            }\n        } else {\n            length = 0;\n        }\n    }\n    return -1;\n}",
+      "tests": [
+        {
+          "call": "firstWarmRun(new int[]{}, 10, 1)",
+          "expected": "-1"
+        },
+        {
+          "call": "firstWarmRun(new int[]{2}, 2, 1)",
+          "expected": "0"
+        },
+        {
+          "call": "firstWarmRun(new int[]{1, 2, 3}, 0, 4)",
+          "expected": "-1"
+        },
+        {
+          "call": "firstWarmRun(new int[]{7, 8, 7, 7}, 7, 2)",
+          "expected": "0"
+        },
+        {
+          "call": "firstWarmRun(new int[]{4, 4, 0, 4, 6, 7}, 4, 3)",
+          "expected": "3"
+        },
+        {
+          "call": "firstWarmRun(new int[]{8, 2, 8, 2, 8}, 7, 2)",
+          "expected": "-1"
+        },
+        {
+          "call": "firstWarmRun(new int[]{-4, -3, -2, -5}, -3, 2)",
+          "expected": "1"
+        },
+        {
+          "call": "firstWarmRun(new int[]{10, 2, 3, 5, 5, 5}, 5, 3)",
+          "expected": "3"
+        },
+        {
+          "call": "firstWarmRun(new int[]{0, 9, 10, 8, 9, 9}, 9, 2)",
+          "expected": "1"
+        }
+      ],
+      "topic": "数组与循环"
+    },
+    {
+      "id": "waitList",
+      "title": "超额请求队列",
+      "week": 9,
+      "prompt": "Each name may claim at most limit seats. Requests arrive in list order, one seat per request. Return a new list of the rejected names in arrival order, including repeated rejections. Names are case-sensitive. The input list and names are non-null, and limit is nonnegative. Do not change the input.",
+      "signature": "public static List<String> waitList(List<String> requests, int limit)",
+      "recursive": false,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static List<String> waitList(List<String> requests, int limit) {\n    Map<String, Integer> used = new HashMap<>();\n    List<String> rejected = new ArrayList<>();\n    for (String name : requests) {\n        int seats = used.getOrDefault(name, 0);\n        if (seats >= limit) {\n            rejected.add(name);\n        } else {\n            used.put(name, seats + 1);\n        }\n    }\n    return rejected;\n}",
+      "tests": [
+        {
+          "call": "waitList(List.of(), 0)",
+          "expected": "[]"
+        },
+        {
+          "call": "waitList(List.of(\"Sam\"), 0)",
+          "expected": "[Sam]"
+        },
+        {
+          "call": "waitList(List.of(\"E\", \"E\"), 2)",
+          "expected": "[]"
+        },
+        {
+          "call": "waitList(List.of(\"Mo\", \"mo\", \"Mo\", \"mo\", \"Mo\"), 1)",
+          "expected": "[Mo, mo, Mo]"
+        },
+        {
+          "call": "waitList(List.of(\"B\", \"A\", \"A\", \"B\", \"A\", \"B\", \"A\"), 2)",
+          "expected": "[A, B, A]"
+        },
+        {
+          "call": "waitList(List.of(\"x\", \"y\", \"z\"), 1)",
+          "expected": "[]"
+        },
+        {
+          "call": "waitList(List.of(\"A\", \"A\", \"A\", \"A\"), 1)",
+          "expected": "[A, A, A]"
+        },
+        {
+          "call": "waitList(List.of(\"B\", \"A\", \"B\"), 0)",
+          "expected": "[B, A, B]"
+        }
+      ],
+      "topic": "Map 与列表"
+    },
+    {
+      "id": "firstStation",
+      "title": "查找可用站名",
+      "week": 11,
+      "prompt": "A non-null array contains up to 100 station names. Return the zero-based index of the first non-null name with at least minLength characters after calling trim(). Return -1 if there is no match. minLength is positive. Write a separate recursive helper that checks one name per call, starting at index 0. Do not use loops or streams.",
+      "signature": "public static int firstStation(String[] names, int minLength)",
+      "recursive": true,
+      "helper": true,
+      "points": 15,
+      "type": "java",
+      "solution": "public static int firstStation(String[] names, int minLength) {\n    return findStation(names, minLength, 0);\n}\n\nprivate static int findStation(String[] names, int minLength, int i) {\n    if (i == names.length) {\n        return -1;\n    }\n    if (names[i] != null && names[i].trim().length() >= minLength) {\n        return i;\n    }\n    return findStation(names, minLength, i + 1);\n}",
+      "tests": [
+        {
+          "call": "firstStation(new String[]{}, 1)",
+          "expected": "-1"
+        },
+        {
+          "call": "firstStation(new String[]{null}, 1)",
+          "expected": "-1"
+        },
+        {
+          "call": "firstStation(new String[]{\"\", \"   \", \"  A   \"}, 2)",
+          "expected": "-1"
+        },
+        {
+          "call": "firstStation(new String[]{\"  East  \", \"North\"}, 4)",
+          "expected": "0"
+        },
+        {
+          "call": "firstStation(new String[]{null, \"\", \" Top \", \"Above\"}, 3)",
+          "expected": "2"
+        },
+        {
+          "call": "firstStation(new String[]{\"A B\", \"AX\"}, 3)",
+          "expected": "0"
+        },
+        {
+          "call": "firstStation(new String[]{\" a \", \"  \", \"abc\"}, 3)",
+          "expected": "2"
+        },
+        {
+          "call": "firstStation(new String[]{\"x\", \"y\", \"z\"}, 1)",
+          "expected": "0"
+        }
+      ]
+    },
+    {
+      "id": "missingRuns",
+      "title": "缺失片段计数",
+      "week": 11,
+      "prompt": "A recording is stored as a non-null array of up to 100 strings. A missing entry is either null or the empty string. Count maximal consecutive runs of missing entries. A space is valid recorded content. Write a separate recursive helper that advances one index per call. Do not use loops or streams.",
+      "signature": "public static int missingRuns(String[] clips)",
+      "recursive": true,
+      "helper": true,
+      "points": 15,
+      "type": "java",
+      "solution": "public static int missingRuns(String[] clips) {\n    return countFrom(clips, 0);\n}\n\nprivate static int countFrom(String[] clips, int i) {\n    if (i == clips.length) {\n        return 0;\n    }\n    boolean missing = clips[i] == null || clips[i].isEmpty();\n    boolean startsRun = i == 0 || (clips[i - 1] != null && !clips[i - 1].isEmpty());\n    return (missing && startsRun ? 1 : 0) + countFrom(clips, i + 1);\n}",
+      "tests": [
+        {
+          "call": "missingRuns(new String[]{})",
+          "expected": "0"
+        },
+        {
+          "call": "missingRuns(new String[]{null})",
+          "expected": "1"
+        },
+        {
+          "call": "missingRuns(new String[]{\"\"})",
+          "expected": "1"
+        },
+        {
+          "call": "missingRuns(new String[]{\" \", \"ok\"})",
+          "expected": "0"
+        },
+        {
+          "call": "missingRuns(new String[]{null, \"\", null})",
+          "expected": "1"
+        },
+        {
+          "call": "missingRuns(new String[]{\"x\", \"\", \"\", \"y\", null})",
+          "expected": "2"
+        },
+        {
+          "call": "missingRuns(new String[]{null, \"\", \" \", \"\", null, \"A\", \"\"})",
+          "expected": "3"
+        },
+        {
+          "call": "missingRuns(new String[]{\"a\", \"b\", null, \"c\", \"d\"})",
+          "expected": "1"
+        },
+        {
+          "call": "missingRuns(new String[]{\"\", \"A\", \"\", null, \"\", null})",
+          "expected": "2"
+        }
+      ]
+    },
+    {
+      "id": "rotateBlocks",
+      "title": "分组轮转",
+      "week": 5,
+      "prompt": "Divide a non-null string of ASCII characters into consecutive blocks of size n, starting at the left. In each complete block, move its last character to the front and keep the rest in order. Leave a final shorter block unchanged. Return the resulting string. n is positive.",
+      "signature": "public static String rotateBlocks(String text, int n)",
+      "recursive": false,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static String rotateBlocks(String text, int n) {\n    StringBuilder result = new StringBuilder();\n    int start = 0;\n    while (text.length() - start >= n) {\n        int last = start + n - 1;\n        result.append(text.charAt(last));\n        result.append(text, start, last);\n        start += n;\n    }\n    result.append(text.substring(start));\n    return result.toString();\n}",
+      "tests": [
+        {
+          "call": "rotateBlocks(\"\", 3)",
+          "expected": ""
+        },
+        {
+          "call": "rotateBlocks(\"a\", 1)",
+          "expected": "a"
+        },
+        {
+          "call": "rotateBlocks(\"abc\", 4)",
+          "expected": "abc"
+        },
+        {
+          "call": "rotateBlocks(\"abcd\", 4)",
+          "expected": "dabc"
+        },
+        {
+          "call": "rotateBlocks(\"abcdefg\", 3)",
+          "expected": "cabfdeg"
+        },
+        {
+          "call": "rotateBlocks(\"ABCxy\", 2)",
+          "expected": "BAxCy"
+        },
+        {
+          "call": "rotateBlocks(\"ok 123\", 3)",
+          "expected": " ok312"
+        },
+        {
+          "call": "rotateBlocks(\"jAZz\", 1)",
+          "expected": "jAZz"
+        },
+        {
+          "call": "rotateBlocks(\"0123456789\", 4)",
+          "expected": "3012745689"
+        }
+      ]
+    },
+    {
+      "id": "rides",
+      "title": "递增票价的乘车次数",
+      "week": 3,
+      "prompt": "The first ride costs 2 tokens. Each later ride costs 3 tokens more than the previous one. Rides must be taken in order. Given a budget from 0 to 1,000,000 tokens, return the greatest number of complete rides you can afford.",
+      "signature": "public static int rides(int tokens)",
+      "recursive": false,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static int rides(int tokens) {\n    int count = 0;\n    int price = 2;\n    while (tokens >= price) {\n        tokens -= price;\n        price += 3;\n        count++;\n    }\n    return count;\n}",
+      "tests": [
+        {
+          "call": "rides(0)",
+          "expected": "0"
+        },
+        {
+          "call": "rides(1)",
+          "expected": "0"
+        },
+        {
+          "call": "rides(2)",
+          "expected": "1"
+        },
+        {
+          "call": "rides(6)",
+          "expected": "1"
+        },
+        {
+          "call": "rides(7)",
+          "expected": "2"
+        },
+        {
+          "call": "rides(14)",
+          "expected": "2"
+        },
+        {
+          "call": "rides(15)",
+          "expected": "3"
+        },
+        {
+          "call": "rides(26)",
+          "expected": "4"
+        },
+        {
+          "call": "rides(1000000)",
+          "expected": "816"
+        }
+      ]
+    },
+    {
+      "id": "Ticket",
+      "title": "工作室预约票",
+      "week": 7,
+      "prompt": "Write two public static nested classes. Ticket stores a private int minutes. Its public constructor takes the duration in minutes (1 to 180 inclusive) and throws IllegalArgumentException outside that range. Its public int cost() charges 4 credits per started 30-minute block. StudentTicket extends Ticket, passes the same duration to the parent constructor and overrides cost() to waive 3 credits from the total, with a minimum charge of 2.",
+      "signature": "public static class Ticket  /  public static class StudentTicket extends Ticket",
+      "recursive": false,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static class Ticket {\n    private final int minutes;\n\n    public Ticket(int minutes) {\n        if (minutes < 1 || minutes > 180) {\n            throw new IllegalArgumentException();\n        }\n        this.minutes = minutes;\n    }\n\n    public int cost() {\n        return 4 * ((minutes + 29) / 30);\n    }\n}\n\npublic static class StudentTicket extends Ticket {\n    public StudentTicket(int minutes) {\n        super(minutes);\n    }\n\n    @Override\n    public int cost() {\n        return Math.max(2, super.cost() - 3);\n    }\n}",
+      "tests": [
+        {
+          "call": "new Ticket(1).cost()",
+          "expected": "4"
+        },
+        {
+          "call": "new Ticket(30).cost()",
+          "expected": "4"
+        },
+        {
+          "call": "new Ticket(31).cost()",
+          "expected": "8"
+        },
+        {
+          "call": "new Ticket(180).cost()",
+          "expected": "24"
+        },
+        {
+          "call": "new Ticket(0).cost()",
+          "expected": "!IllegalArgumentException"
+        },
+        {
+          "call": "new StudentTicket(181).cost()",
+          "expected": "!IllegalArgumentException"
+        },
+        {
+          "call": "new StudentTicket(15).cost()",
+          "expected": "2"
+        },
+        {
+          "call": "((Ticket) new StudentTicket(60)).cost()",
+          "expected": "5"
+        },
+        {
+          "call": "((Ticket) new StudentTicket(61)).cost()",
+          "expected": "9"
+        }
+      ]
+    },
+    {
+      "id": "busiestColumn",
+      "title": "逐列汇总座位",
+      "week": 4,
+      "prompt": "A non-null array contains non-null rows of seats. Rows may have different lengths. A seat is available if its value is 1 and occupied if it is 0. Return the zero-based column index with the most available seats, choosing the smallest index on a tie. Missing seats contribute nothing. Return -1 if no seat is available.",
+      "signature": "public static int busiestColumn(int[][] seats)",
+      "recursive": false,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static int busiestColumn(int[][] seats) {\n    int width = 0;\n    for (int[] row : seats) {\n        width = Math.max(width, row.length);\n    }\n    int[] available = new int[width];\n    for (int[] row : seats) {\n        for (int col = 0; col < row.length; col++) {\n            available[col] += row[col];\n        }\n    }\n    int best = -1;\n    int most = 0;\n    for (int col = 0; col < width; col++) {\n        if (available[col] > most) {\n            most = available[col];\n            best = col;\n        }\n    }\n    return best;\n}",
+      "tests": [
+        {
+          "call": "busiestColumn(new int[][]{})",
+          "expected": "-1"
+        },
+        {
+          "call": "busiestColumn(new int[][]{{}, {}})",
+          "expected": "-1"
+        },
+        {
+          "call": "busiestColumn(new int[][]{{0}, {0, 0}})",
+          "expected": "-1"
+        },
+        {
+          "call": "busiestColumn(new int[][]{{1}})",
+          "expected": "0"
+        },
+        {
+          "call": "busiestColumn(new int[][]{{1, 1, 0}, {0, 1, 1}})",
+          "expected": "1"
+        },
+        {
+          "call": "busiestColumn(new int[][]{{0, 1}, {1}, {}, {0, 0, 1}})",
+          "expected": "0"
+        },
+        {
+          "call": "busiestColumn(new int[][]{{0, 1, 0}, {0, 0, 1}, {0, 0, 1}})",
+          "expected": "2"
+        },
+        {
+          "call": "busiestColumn(new int[][]{{0}, {}, {0, 0, 0, 1}})",
+          "expected": "3"
+        }
+      ]
+    },
+    {
+      "id": "lengthWinners",
+      "title": "每种长度的代表词",
+      "week": 9,
+      "prompt": "Given a non-null list of non-null ASCII words, choose the lexicographically smallest word at each length using String.compareTo. Empty words are allowed. Return a map from length to chosen word whose keys iterate in ascending numeric order. Do not change the input.",
+      "signature": "public static Map<Integer, String> lengthWinners(List<String> words)",
+      "recursive": false,
+      "helper": false,
+      "points": 15,
+      "type": "java",
+      "solution": "public static Map<Integer, String> lengthWinners(List<String> words) {\n    Map<Integer, String> winners = new TreeMap<>();\n    for (String word : words) {\n        int key = word.length();\n        String current = winners.get(key);\n        if (current == null || word.compareTo(current) < 0) {\n            winners.put(key, word);\n        }\n    }\n    return winners;\n}",
+      "tests": [
+        {
+          "call": "lengthWinners(List.of())",
+          "expected": "{}"
+        },
+        {
+          "call": "lengthWinners(List.of(\"\"))",
+          "expected": "{0=}"
+        },
+        {
+          "call": "lengthWinners(List.of(\"lane\"))",
+          "expected": "{4=lane}"
+        },
+        {
+          "call": "lengthWinners(List.of(\"bus\", \"cat\", \"ant\"))",
+          "expected": "{3=ant}"
+        },
+        {
+          "call": "lengthWinners(List.of(\"go\", \"Up\", \"ox\", \"up\"))",
+          "expected": "{2=Up}"
+        },
+        {
+          "call": "lengthWinners(List.of(\"\", \"dog\", \"bat\", \"a\", \"hi\", \"at\"))",
+          "expected": "{0=, 1=a, 2=at, 3=bat}"
+        },
+        {
+          "call": "lengthWinners(List.of(\"aaa\", \"aaa\", \"A\", \"a\"))",
+          "expected": "{1=A, 3=aaa}"
+        },
+        {
+          "call": "lengthWinners(List.of(\"abcdefghij\", \"no\", \"light\", \"it\"))",
+          "expected": "{2=it, 5=light, 10=abcdefghij}"
+        }
+      ]
+    }
+  ]
+}
