@@ -55,7 +55,7 @@ class Site(BaseHTTPRequestHandler):
         self.send_header("Referrer-Policy", "no-referrer")
         self.send_header(
             "Content-Security-Policy",
-            "default-src 'self'; style-src 'self' 'unsafe-inline'; "
+            "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' https://raw.githubusercontent.com https://huggingface.co https://*.huggingface.co https://*.hf.co; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; "
             "object-src 'none'; frame-ancestors 'none'; base-uri 'none'",
         )
         super().end_headers()

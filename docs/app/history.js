@@ -40,7 +40,7 @@ async function markSubmission(payload,bank,progress){
     const rows=[];
     for(const id of payload.ids){
         const q=bank[id],answer=payload.answers[id]??(q.size?Array(q.size).fill(''):'');
-        rows.push({id,answer,...await scoreAnswer(q,answer,progress)});
+        rows.push({id,answer,flagged:!!payload.flags?.[id],seconds:Math.round(payload.seconds?.[id]||0),...await scoreAnswer(q,answer,progress)});
     }
     const {uid,mode,batch}=payload;
     return {uid,mode,batch,time:Date.now(),rows,score:totalScore(rows),

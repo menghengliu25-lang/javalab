@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="160" viewBox="0 0 212 160">
+  <defs>
+    <linearGradient id="red" x1=".1" y1="0" x2=".6" y2="1">
+      <stop stop-color="#ff9163"/>
+      <stop offset=".4" stop-color="#ff5142"/>
+      <stop offset="1" stop-color="#cb1938"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx=".25" cy=".28" r=".84">
+      <stop stop-color="#fff"/>
+      <stop offset=".6" stop-color="#fffef2"/>
+      <stop offset="1" stop-color="#8ad7fb"/>
+    </radialGradient>
+    <linearGradient id="streak" x1="0" y1="1" x2=".6" y2=".35">
+      <stop stop-color="#ff7935"/>
+      <stop offset="1" stop-color="#ffe077"/>
+    </linearGradient>
+  </defs>
+  <path fill="#102c62" d="M28 92C20 48 80 23 118 27c29 3 68 20 69 49 2 35-29 63-77 61-40-1-76-13-82-45"/>
+  <path fill="#16529c" d="M34 106Q86 47 184 64C203 124 82 170 34 106"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#44d7ff" stroke-width="2" d="M17 99Q51 45 94 28M152 117l42-39m-27 47 30-26M76 135l39-24"/>
+    <path stroke="#ffb748" stroke-width="3" d="m54 31 9-8m107 19 14-14m4 83 9-7"/>
+    <path stroke="#70bfff" d="M11 122Q43 71 75 53M70 116l39-19m74-36 17-9"/>
+  </g>
+  <g transform="translate(126 55) rotate(-37) scale(.88 1)">
+    <path fill="#091635" d="M-21 44Q-56 28-56-4C-56-64 46-65 46-3Q46 24 9 43L8 99-21 99Z"/>
+    <path fill="#ffc564" d="M-18 42Q-53 28-53-6C-53-65 47-67 47-4Q47 23 10 41L10 97-18 97Z"/>
+    <path fill="url(#red)" stroke="#ad1637" stroke-width="1.5" d="M-14 41Q-49 23-49-8C-49-67 49-67 49-8Q49 23 14 41Z"/>
+    <path fill="none" stroke="#ffd192" stroke-width="2" stroke-linecap="round" d="M-42-17Q-33-48 8-48"/>
+    <path fill="#ffd895" d="M-15 38Q0 33 15 38L11 50 13 95Q13 98 10 98H-12Q-15 98-15 95L-12 50Z"/>
+    <path fill="#13294a" d="M-12 39Q0 35 12 39L9 50 11 94H-12L-9 50Z"/>
+    <path fill="#efa960" d="M-5 38H-1L-3 94H-8ZM4 38H6L7 94H5Z"/>
+  </g>
+  <path fill="url(#streak)" d="M8 137Q30 89 58 64L75 82Q37 99 8 137"/>
+  <path fill="#fff3af" d="M13 128Q39 88 62 75L68 80Q43 90 13 128"/>
+  <circle cx="64" cy="71" r="16" fill="url(#pearl)" stroke="#fff" stroke-width="1.2"/>
+  <path fill="#b5faff" d="m40 45 1.4 7 6.6 2-6.6 1.4L40 63l-1.4-7.6L32 54l6.6-2zm59 49 2 8 8 2-8 2-2 8-1.5-8-8-2 8-2z"/>
+</svg>
